@@ -104,7 +104,11 @@ const kickerHref = series ? seriesUrl(series.id) : data.tags[0] ? tagUrl(data.ta
 
     <figure class="post-cover container rise rise-3">
       <Media src={data.image} alt={data.imageAlt} ratio="3/2" sizes="(min-width: 84rem) 80rem, 100vw" eager />
-      {data.imageCaption && <figcaption class="caption">{data.imageCaption}</figcaption>}
+      {data.imageCaption && (
+        <p class="image-caption" style="text-align: center; font-style: italic; color: #666; margin-top: 0.5rem; font-size: 0.9rem;">
+          {data.imageCaption}
+        </p>
+      )}
     </figure>
 
     <div class:list={["post-main", { "has-toc": showToc }]}>
