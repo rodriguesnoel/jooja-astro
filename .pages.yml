@@ -1,8 +1,11 @@
-collections:
+content:
   - name: posts
     label: Work & Blog Posts
+    type: collection
     path: src/content/blog
-    format: markdown
+    view:
+      fields: [title, date]
+      size: small
     fields:
       - name: title
         label: Title
@@ -18,4 +21,8 @@ collections:
         type: list
       - name: body
         label: Content
-        type: markdown
+        type: rich-text
+
+media:
+  path: public/images
+  public-folder: images
