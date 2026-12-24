@@ -14,23 +14,23 @@ imageCaption: >-
 tags:
   - News, reflections
 ---
-Twenty twenty-six was &lt;strong&gt;vile&lt;/strong&gt;!
+Twenty twenty-six was ***vile***!
 
 If you’re feeling exhausted by the news cycle, you aren’t alone. It’s been a year where the headlines felt less like updates and more like a list of casualties.
 
-We’ve watched wars escalate and holocausts unfold in Palestine, Congo, and Sudan. We’ve seen poverty widen, the climate deteriorate, and misinformation blur the line between truth and fiction.
+We’ve watched wars escalate and holocausts unfold in Palestine, Congo, and Sudan. We’ve seen poverty widen, the climate deteriorate, and misinformation keeping us divided.
 
 On top of that, we’ve been bombarded by AI companies screaming about FOMO, while an unstable global economy leaves billions of people trying to keep their heads above water.
 
 It’s a lot.
 
-But as we sit down to write this Christmas post, we’re reminded that there's always hope. A little optimism to light up the dark.
+But as we sit down to write this Christmas post, we’re reminded that there's always hope. A little bit of  optimism to brighten up some spots. And to fuel us to be more humane and sustainable.
 
 Of course, we can’t single-handedly solve global geopolitics or fix planet Earth overnight. But we can control the small corner of the world we inhabit.
 
 We can choose to be kinder, to listen better, and to do our work with a little more intention.
 
-At jooja!, we decided to make our own "small change" recently. After 16 years of wrestling with WordPress, we finally said goodbye to the bloat and migrated our entire site to &lt;strong&gt;Astro&lt;/strong&gt;.
+At jooja!, we decided to make our own "small change" recently. After 16 years of wrestling with WordPress, we finally said goodbye to the bloat and migrated our entire site to ***Astro***.
 
 Does that matter in the grand scheme of things? Absolutely not! But it matters to us. It’s our way of shedding the unnecessary weight, focusing on what actually works, and telling our stories in a way that’s cleaner, faster, and built for the future.
 
