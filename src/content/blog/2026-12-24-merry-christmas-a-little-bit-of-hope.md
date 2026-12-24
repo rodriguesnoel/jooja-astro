@@ -12,7 +12,8 @@ imageCaption: >-
   Taybeh, Palestine, which was attacked by Jewish terrorists. Photograph © John
   Wessels/AFP/Getty Images
 tags:
-  - News, reflections
+  - News
+  - reflections
 ---
 Twenty twenty-six was ***vile***!
 
