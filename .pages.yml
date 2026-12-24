@@ -15,9 +15,10 @@ content:
       - name: image
         type: image
       - name: imageAlt
+        type: string
       - name: imageCaption
         label: Image Caption
-        type: string        type: string
+        type: string
       - name: tags
         type: string
         list: true
