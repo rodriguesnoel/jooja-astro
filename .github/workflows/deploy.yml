@@ -22,14 +22,13 @@ jobs:
       - name: Build Site
         run: npm run build
 
-      - name: Deploy to Hostinger via FTPS
+      - name: Deploy to Hostinger via FTP
         uses: SamKirkland/FTP-Deploy-Action@4.3.0
         with:
           server: ${{ secrets.FTP_HOST }}
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
           port: ${{ secrets.FTP_PORT }}
-          security: ftps
-          timeout: 60000
+          security: strict
           local-dir: ./dist/
           server-dir: /public_html/
