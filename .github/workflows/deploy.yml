@@ -22,6 +22,9 @@ jobs:
       - name: Build Site
         run: npm run build
 
+      - name: Remove .well-known from build
+        run: rm -rf dist/.well-known
+
       - name: Deploy to Hostinger via FTP
         uses: SamKirkland/FTP-Deploy-Action@4.3.0
         with:
@@ -32,5 +35,3 @@ jobs:
           security: strict
           local-dir: ./dist/
           server-dir: /public_html/
-          exclude: |
-            .well-known
