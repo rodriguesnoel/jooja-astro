@@ -1,0 +1,103 @@
+---
+import Base from "../../layouts/Base.astro";
+---
+<Base title="Video Marketing Singapore | jooja! Advertising" description="jooja! is a Singapore-based video marketing agency specialising in corporate video, B2B storytelling, and multi-format production. Sticky solutions that work.">
+  
+  <!-- 1. The Hero Wrapper with Overlay -->
+  <div class="hero-wrapper">
+    <img src="/images/video-marketing-singapore.jpg" alt="Video Marketing Singapore production setup" />
+    <h2 class="hero-overlay-text">Nobody reads the press release,<br>so just show them the Video.</h2>
+  </div>
+
+  <!-- 2. The Main Content Container -->
+  <main class="container page-content">
+    <h1>Video Marketing Singapore</h1>
+
+    <p>In Singapore’s fiercely competitive B2B landscape, decision-makers are inundated with whitepapers, pitch decks, and cold emails. The attention span of a procurement officer or a C-suite executive is shorter than ever.</p>
+    
+    <p>At <strong>jooja!</strong>, we help B2B brands cut through the noise. We have spent over two decades helping companies connect, engage, and convert by shifting their focus from static text to dynamic, data-driven video.</p>
+
+    <h2>Why B2B Brands in Singapore Need Video</h2>
+    <p>Singapore is a highly digital, mobile-first market. Your B2B clients are just as likely to watch a two-minute explainer video on their phone as they are to read a ten-page PDF. Video marketing allows you to:</p>
+    <ul>
+      <li><strong>Simplify complex solutions:</strong> If you sell SaaS, logistics tech, or financial services, video distils a complicated value proposition into a digestible, visual narrative.</li>
+      <li><strong>Build trust at scale:</strong> A well-produced corporate film humanises your brand, putting faces to the name and establishing immediate credibility.</li>
+      <li><strong>Boost SEO and dwell time:</strong> Embedding video on your landing pages increases the time users spend on your site, a major ranking signal for Google.</li>
+    </ul>
+
+    <h2>Our Core Video Services</h2>
+    <p>Not all video is created equal. For B2B brands, we focus on three core formats that move the needle:</p>
+
+    <h3>1. Brand &amp; Corporate Films</h3>
+    <p>Your digital handshake. A high-quality corporate film tells the story of <em>who</em> you are, <em>why</em> you exist, and <em>how</em> you solve problems. It is the perfect asset for your homepage, investor relations, and recruitment.</p>
+
+    <h3>2. Product &amp; Explainer Videos</h3>
+    <p>If you have a physical product or a digital platform, you need to show it in action. Product videos highlight the USPs without the fluff. For tech companies, animated explainers or screen-capture demos are invaluable for shortening the sales cycle.</p>
+
+    <h3>3. Short-Form Social Video</h3>
+    <p>B2B marketing is no longer confined to email. LinkedIn is a powerhouse for B2B lead generation, and short-form video (under 60 seconds) is the most engaging format on the platform. Snappy, behind-the-scenes clips, quick industry insights, or client testimonials work exceptionally well here.</p>
+
+    <h2>The jooja! Philosophy: Data-Driven Storytelling</h2>
+    <p>We famously believe that <strong>you can't improvise on nothing</strong>. You have to improvise on <em>something</em>.</p>
+    <p>For us, that "something" is data and strategy. Before we write a single line of script or storyboard a shot, we look at the facts. Who are we talking to? What is the one thing we want them to feel? What action do we want them to take?</p>
+    <p>Once we have the right box to think in, we fill it with original writing, sharp direction, and design that performs. We don't just make videos that look good; we make <strong>sticky solutions that work</strong>.</p>
+
+    <h2>Ready to Rumble?</h2>
+    <p>If you're ready to elevate your brand's presence and start converting attention into action, let's have a <a href="/about/#faq">chat</a>.</p>
+  </main>
+</Base>
+
+<style>
+  /* 3. The New Overlay CSS */
+  .hero-wrapper {
+    position: relative;
+    width: 100%;
+    max-height: 500px;
+    overflow: hidden;
+    margin-bottom: 1rem;
+  }
+  .hero-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .hero-overlay-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-family: var(--font-display, Georgia, serif);
+    font-size: clamp(2.5rem, 6vw, 4rem);
+    font-weight: 700;
+    color: #ffffff;
+    opacity: 1;
+    text-align: center;
+    width: 90%;
+    line-height: 1.1;
+    margin: 0;
+    pointer-events: none;
+    text-transform: none;
+    letter-spacing: 0.02em;
+  }
+
+  /* 4. Existing Text Styles */
+  .container { max-width: 800px; margin: 0 auto; padding: 4rem 1rem; }
+  .page-content h1 { font-size: 2.5rem; margin-bottom: 2rem; }
+  .page-content h2 { font-size: 1.8rem; margin-top: 3rem; margin-bottom: 1rem; color: var(--color-accent, #d4af37); }
+  .page-content h3 { font-size: 1.5rem; margin-top: 2.5rem; margin-bottom: 1rem; color: var(--color-accent, #d4af37); }
+  .page-content p, .page-content li { line-height: 1.6; margin-bottom: 1rem; font-size: 1.18rem; color: var(--color-text, #b9b3a6); }
+  .page-content ul { margin-left: 1.5rem; margin-bottom: 1.5rem; }
+  
+  .page-content a {
+    color: var(--color-text, #ffffff);
+    text-decoration: underline;
+    text-decoration-color: var(--color-accent, #d4af37);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 2px;
+    transition: color 0.2s ease;
+  }
+  .page-content a:hover {
+    color: var(--color-accent, #d4af37);
+  }
+</style>

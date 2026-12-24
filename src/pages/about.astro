@@ -1,0 +1,90 @@
+---
+import Base from "../layouts/Base.astro";
+import ImageSection from "../components/sections/ImageSection.astro";
+import RichText from "../components/sections/RichText.astro";
+
+const imageData = {
+  type: "image",
+  image: "/images/about-singapore-space.jpg",
+  imageAlt: "jooja studio workspace",
+  caption: "Our creative space in Singapore.",
+  size: "wide",
+  ratio: "panorama",
+};
+
+const backgroundData = {
+  type: "rich-text",
+  eyebrow: "BACKGROUND",
+  heading: "Once upon a time",
+  text: "We started in 2004 with print. When print faded, we learned web. And when social media blew up, we got into video. Still, what matters most is storytelling. Not just any stories, but narratives that make sense of the data and move people to act.",
+  layout: "column",
+};
+
+const whoAreWeData = {
+  type: "rich-text",
+  eyebrow: "WHO ARE WE",
+  heading: "¡Hola, amigos!",
+  text: "Meet Noel and Chris, the folks behind jooja! Noel writes, art-directs, and edits. Turning ideas into sharp, useful stories. Chris handles branding and marketing, making sure those stories land with the right people. Different skills, same instinct: honest, sticky, and built to move people to act.",
+  layout: "column",
+};
+---
+
+<Base title="About jooja! | Video Marketing Singapore" description="About jooja! Advertising. A Singapore-based agency specialising in video marketing, copywriting, and web development.">
+  <main>
+    <section class="about-hero container">
+      <p class="about-hero__eyebrow">ABOUT</p>
+      <h1 class="about-hero__heading">It's only <em>creative</em> if it <em>sells</em>!</h1>
+      <p class="about-hero__lead">
+        jooja! is a multi-disciplinary studio that specialises in <a href="/about/video">video marketing</a> and <a href="/about/web">web development</a>. We're, in essence, storytellers who provide sticky solutions that work.
+      </p>
+      <a href="#faq" class="about-hero__btn">Get in Touch</a>
+    </section>
+
+    <ImageSection {...imageData} />
+    <RichText {...backgroundData} />
+    <RichText {...whoAreWeData} />
+
+    <section id="faq" class="faq-section container">
+      <header class="faq-header">
+        <h2>Questions people ask</h2>
+      </header>
+      <div class="faq-list">
+        <details>
+          <summary>What services does jooja! offer?</summary>
+          <p>jooja! specialises in video marketing, content creation, and web development. We help brands connect, engage, and convert through compelling storytelling.</p>
+        </details>
+        <details>
+          <summary>How can I get in touch?</summary>
+          <p>You can reach out directly to either <a href="mailto:chris@jooja.com">Chris</a> or <a href="mailto:noel@jooja.com">Noel</a>.</p>
+        </details>
+        <details>
+          <summary>Where are you based?</summary>
+          <p>jooja! is based in Singapore, working with clients globally.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+</Base>
+
+<style>
+  html { scroll-behavior: smooth; }
+  .about-hero { padding-block: clamp(3rem, 8vw, 6rem) clamp(2rem, 4vw, 3rem); text-align: left; }
+  .about-hero__eyebrow { font-size: 0.875rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--color-accent, #d4af37); margin-block-end: 1.5rem; }
+  .about-hero__heading { font-family: var(--font-display, Georgia, serif); font-size: clamp(2.75rem, 7vw, 5.5rem); line-height: 1.02; font-weight: 700; margin-block-end: 1.5rem; color: var(--color-text, #f5f1e8); max-width: 18ch; }
+  .about-hero__heading em { color: var(--color-accent, #d4af37); font-style: italic; }
+  .about-hero__lead { font-family: var(--font-display, Georgia, serif); font-size: clamp(1.25rem, 2.2vw, 1.75rem); line-height: 1.4; color: var(--color-text-muted, #b9b3a6); max-width: 52ch; margin-block-end: 2.5rem; }
+  .about-hero__lead a { color: inherit; text-decoration: underline; text-decoration-color: var(--color-accent, #d4af37); text-underline-offset: 3px; }
+  .about-hero__lead a:hover { color: var(--color-accent, #d4af37); }
+  .about-hero__btn { display: inline-block; padding: 0.85rem 1.6rem; background: var(--color-text, #f5f1e8); color: var(--color-background, #0f1115); text-decoration: none; border-radius: 999px; font-weight: 600; }
+  .about-hero__btn:hover { background: var(--color-accent, #d4af37); }
+  .faq-section { padding-block: 4rem; }
+  .faq-header h2 { font-size: 2rem; margin-block-end: 2rem; text-align: left; }
+  .faq-list { display: flex; flex-direction: column; gap: 1rem; }
+  details { border-block-end: 1px solid var(--color-border, #2a2f3a); padding-block: 1rem; }
+  summary { font-weight: 600; font-size: 1.125rem; cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: '+'; font-size: 1.5rem; font-weight: 300; }
+  details[open] summary::after { content: '−'; }
+  details p { margin-block-start: 1rem; color: var(--color-text-muted, #b9b3a6); line-height: 1.6; }
+  details a { color: var(--color-accent, #d4af37); text-decoration: underline; }
+</style>

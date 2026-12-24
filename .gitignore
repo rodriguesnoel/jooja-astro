@@ -1,0 +1,14 @@
+# Deployment zip
+jooja-site.zip
+
+# Build output
+dist/
+
+# Astro cache and local state
+.astro/
+
+# Dependencies
+node_modules/
+
+# Mac OS files
+.DS_Store

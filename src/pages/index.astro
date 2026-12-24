@@ -1,0 +1,57 @@
+---
+import Base from "../layouts/Base.astro";
+import Intro from "../components/sections/Intro.astro";
+import Featured from "../components/sections/Featured.astro";
+import Posts from "../components/sections/Posts.astro";
+
+const introData = {
+  type: "intro",
+  level: 1,
+  layout: "portrait",
+  image: "/images/charlesmingus.png",
+  imageAlt: "Portrait of Charles Mingus",
+  eyebrow: "We love thinking inside the box because",
+  heading: "You can't improvise on <em>nothing</em>, you've gotta improvise on <em>something</em>!",
+  text: "Charles Mingus famously said that brainstorming becomes more productive when it's focused. We just need to find a new box to think in.",
+  cta: { label: "Our Work", href: "/work" },
+  secondaryCta: { label: "Get in Touch", href: "/about/#faq" },
+};
+---
+
+<Base title="jooja! | Video Marketing Singapore & Multi-disciplinary Storyteller" description="jooja! is a Singapore-based video marketing agency specialising in content creation, video production, and web development. We're, in essence, storytellers who provide sticky solutions that work.">
+  <main>
+    <Intro {...introData} />
+    <Featured more={3} layout="lead" />
+    <Posts
+      eyebrow="Recent"
+      heading="Check out all our work below!"
+      layout="cards"
+      cta={{ href: '/work/', label: 'See all past work' }} 
+      offset={4}
+      limit={5}
+    />
+  </main>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "serviceType": "Video Marketing and Web Development",
+  "provider": {
+    "@type": "LocalBusiness",
+    "name": "jooja! Advertising"
+  },
+  "areaServed": {
+    "@type": "Country",
+    "name": "Singapore"
+  },
+  "description": "jooja! provides video marketing, video production, and responsive web development for B2B brands in Singapore."
+}
+  </script>
+</Base>
+
+<script is:inline>
+  document.addEventListener('DOMContentLoaded', () => {
+    const btn = document.getElementById('contact-btn');
+    if (btn) btn.href = 'mailto:' + 'web' + '@' + 'jooja.com';
+  });
+</script>

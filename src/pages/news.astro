@@ -1,0 +1,58 @@
+---
+import { getCollection } from "astro:content";
+import Base from "../layouts/Base.astro";
+import Featured from "../components/sections/Featured.astro";
+import Posts from "../components/sections/Posts.astro";
+
+const allPosts = await getCollection("blog");
+const newsPosts = allPosts
+  .filter((p) => p.data.tags.includes("News"))
+  .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+const latestNews = newsPosts[0];
+---
+
+<Base title="News" description="Things that inspire and aggravate us.">
+  <main>
+    <!-- Standardized Hero Section -->
+    <section class="page-hero container">
+      <h1 class="page-hero__heading">News</h1>
+      <p class="page-hero__lead">Things that inspire and aggravate us.</p>
+    </section>
+
+    {/* Big lead = the latest News post */}
+    {latestNews && (
+      <Featured post={latestNews.id} layout="lead" more={0} />
+    )}
+
+    {/* The rest of the News posts as a vertical list */}
+    <Posts
+      eyebrow="News"
+      heading="More News"
+      tag="News"
+      layout="list"
+      offset={1}
+      limit={300}
+    />
+  </main>
+</Base>
+
+<style>
+  /* Exact same typography as Work and About */
+  .page-hero { padding-block: clamp(3rem, 8vw, 6rem) clamp(1rem, 3vw, 2rem); text-align: left; }
+  .page-hero__heading {
+    font-family: var(--font-display, Georgia, serif);
+    font-size: clamp(2.75rem, 7vw, 5.5rem);
+    line-height: 1.02;
+    font-weight: 700;
+    margin-block-end: 1rem;
+    color: var(--color-text, #f5f1e8);
+  }
+  .page-hero__lead {
+    font-family: var(--font-display, Georgia, serif);
+    font-size: clamp(1.25rem, 2.2vw, 1.75rem);
+    line-height: 1.4;
+    color: var(--color-text-muted, #b9b3a6);
+    max-width: 52ch;
+    margin-block-end: 0;
+  }
+</style>

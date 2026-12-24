@@ -1,0 +1,107 @@
+---
+import Base from "../../layouts/Base.astro";
+---
+<Base title="Web Development Singapore | jooja! Advertising" description="jooja! builds blazing-fast, responsive, and SEO-optimised websites using Astro. Sticky solutions that work.">
+  
+  <!-- 1. The Hero Wrapper with Overlay -->
+  <div class="hero-wrapper">
+    <img src="/images/vertumnus.jpg" alt="Vertumnus, the God of Seasons, representing responsive web design" />
+    <h2 class="hero-overlay-text">We code the shape-shifting.<br>You count the goddesses.</h2>
+  </div>
+
+  <!-- 2. The Main Content Container -->
+  <main class="container page-content">
+    <h1>The Seduction of Vertumnus</h1>
+    
+    <p>Vertumnus, the God of Seasons in Roman mythology, has this ability to change his form at will. He used his shape-shifting powers to disguise himself as an old woman and seduced Pomona, the Goddess of Fruitful Abundance, and got her to marry him eventually.</p>
+    <p>Likewise, jooja! has assumed the potency of shape-shifting by building websites that adapt seamlessly to any device. And it has since helped increase our business and pick up goddesses.</p>
+
+    <h2>What Is A Responsive Website?</h2>
+    <p>A responsive website is a site that is designed and coded to adapt to all screen sizes, no matter what device the website's being displayed on. Much like Vertumnus, your website shape-shifts to fit nicely for smartphone, tablet, desktop, or even a foldable phone.</p>
+
+    <img src="/images/uploads/2014/01/responsive-devices.jpg" alt="Responsive Web Design on multiple devices" class="post-image" />
+
+    <h2>Why Should You Care?</h2>
+    
+    <h3>1. Because Old Aunties are Always On-the-go</h3>
+    <p>The old aunty that sells Sin Chew Noodles at Old Airport Road has a Samsung Note, which she uses to watch Chinese micro-dramas about the Sterlings. If the aunty finds the text on your website is too small, she'd very likely to go to your competitor's website. Truth be told, more and more people are replacing their laptops (and even tablets) with phones these days.</p>
+    <p><strong>Statistically</strong>, over 80% of all global web traffic now comes from mobile devices. And the majority of people have a significantly better opinion of brands when they offer a frictionless mobile experience.</p>
+
+    <h3>2. Because Google Likes Fast Websites</h3>
+    <p>Having a responsive website is no longer enough; it must also be <em>blazing fast</em>. Google now uses "Core Web Vitals" to rank websites. If your site is bloated and slow, Google will punish your SEO. This is why we build our sites to be as lightweight as possible, ensuring Google's robots can crawl your site effortlessly and rank you higher.</p>
+
+    <h3>3. Because You're Future-proofing Your Website</h3>
+    <p>The biggest benefit of a responsive website is that it is designed based on screen size, not device. This means that no matter what size screen someone is viewing your website, it will display properly. So, in the future, as new devices (smart TVs, AR glasses, foldables, etc.) are being used for web browsing, your responsive website will still look "current".</p>
+
+    <h2>What Should You Do If You Find Your Website Isn't Responsive?</h2>
+    <p>Scream hysterically for a minute. Then calm down with a cup of Earl Grey. Before calling us to say you'll pay us heaps of moolah to redesign your website.</p>
+    
+    <p>We design and build all our websites on a modern, open-source framework called <strong>Astro</strong>. Unlike bloated legacy platforms like WordPress, an <strong>Astro-built website</strong> is essentially static HTML. This means it loads instantly, is virtually unhackable, and scores 100 on Google's performance tests. Plus, it allows for easy editing, minimal maintenance, and full control (by you, the client).</p>
+
+    <h2>Pricing</h2>
+    <p>Cost-wise, our fees for a standard brochure website are <strong>$2,850 for set-up</strong> with every additional page at <strong>$280</strong>. For an e-Commerce website, the cost is <strong>$3,850 for the set-up</strong>, with every additional page at <strong>$290</strong>.</p>
+    <p>If you require hosting, we highly recommend <a href="https://www.hostinger.com?REFERRALCODE=BXMNOELMRK4M" target="_blank" rel="noopener noreferrer">Hostinger</a>.</p>
+
+    <h2>So... what now?</h2>
+    <ul>
+      <li>Check out our past web works <a href="/work/">here</a></li>
+      <li>Let's get rocking! <a href="/about/#faq">Get in touch</a></li>
+    </ul>
+  </main>
+</Base>
+
+<style>
+  /* 3. The New Overlay CSS */
+  .hero-wrapper {
+    position: relative;
+    width: 100%;
+    max-height: 500px;
+    overflow: hidden;
+    margin-bottom: 1rem;
+  }
+  .hero-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .hero-overlay-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-family: var(--font-display, Georgia, serif);
+    font-size: clamp(2.5rem, 6vw, 4rem);
+    font-weight: 700;
+    color: #ffffff;
+    opacity: 1;
+    text-align: center;
+    width: 90%;
+    line-height: 1.1;
+    margin: 0;
+    pointer-events: none;
+    text-transform: none;
+    letter-spacing: 0.02em;
+  }
+
+  /* 4. Existing Text Styles */
+  .container { max-width: 800px; margin: 0 auto; padding: 4rem 1rem; }
+  .page-content h1 { font-size: 2.5rem; margin-bottom: 2rem; }
+  .page-content h2 { font-size: 1.8rem; margin-top: 3rem; margin-bottom: 1rem; color: var(--color-accent, #d4af37); }
+  .page-content h3 { font-size: 1.5rem; margin-top: 2.5rem; margin-bottom: 1rem; color: var(--color-accent, #d4af37); }
+  .page-content p, .page-content li { line-height: 1.6; margin-bottom: 1rem; font-size: 1.18rem; color: var(--color-text, #f5f1e8); }
+  .page-content img { max-width: 100%; height: auto; margin: 2rem 0; border-radius: 8px; }
+  .page-content ul { margin-left: 1.5rem; margin-bottom: 1.5rem; }
+  
+  .page-content a {
+    color: var(--color-text, #ffffff);
+    text-decoration: underline;
+    text-decoration-color: var(--color-accent, #d4af37);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 2px;
+    transition: color 0.2s ease;
+  }
+  .page-content a:hover {
+    color: var(--color-accent, #d4af37);
+  }
+</style>

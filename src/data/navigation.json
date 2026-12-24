@@ -1,0 +1,60 @@
+{
+  "header": [
+    {
+      "label": "Work",
+      "href": "/work/"
+    },
+    {
+      "label": "News",
+      "href": "/news/"
+    },
+    {
+      "label": "About",
+      "href": "/about/"
+    }
+  ],
+  "cta": null,
+  "footer": [
+    {
+      "heading": "Navigate",
+      "links": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Work",
+          "href": "/work/"
+        },
+        {
+          "label": "News",
+          "href": "/news/"
+        },
+        {
+          "label": "About",
+          "href": "/about/"
+        },
+        {
+          "label": "Contact",
+          "href": "/about/#faq"
+        }
+      ]
+    },
+    {
+      "heading": "Follow",
+      "links": [
+        {
+          "label": "RSS feed",
+          "href": "/rss.xml",
+          "target": "_blank"
+        }
+      ]
+    }
+  ],
+  "legal": [
+    {
+      "label": "Privacy",
+      "href": "/privacy/"
+    }
+  ]
+}

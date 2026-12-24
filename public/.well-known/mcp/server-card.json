@@ -1,0 +1,7 @@
+{
+  "name": "jooja-website",
+  "version": "1.0.0",
+  "description": "jooja! portfolio and service information",
+  "capabilities": ["read"],
+  "endpoints": [{ "url": "https://jooja.com/llms.txt" }]
+}
