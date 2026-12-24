@@ -3,26 +3,25 @@ content:
     label: Work & Blog Posts
     type: collection
     path: src/content/blog
-    view:
-      fields: [title, date]
-      size: small
     fields:
       - name: title
-        label: Title
         type: string
       - name: date
-        label: Date
         type: date
       - name: description
-        label: Description
+        type: string
+      - name: author
+        type: string
+      - name: image
+        type: image
+      - name: imageAlt
         type: string
       - name: tags
-        label: Tags
-        type: list
+        type: string
+        list: true
       - name: body
-        label: Content
         type: rich-text
 
 media:
-  path: public/images
-  public-folder: images
+  input: public/images
+  output: /images
