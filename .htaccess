@@ -1,0 +1,9 @@
+RewriteEngine On
+RewriteBase /
+
+# 1. If the request is already for the dist folder, stop processing
+RewriteCond %{REQUEST_URI} ^/dist/
+RewriteRule ^ - [L]
+
+# 2. Silently rewrite all other requests to the dist folder
+RewriteRule ^(.*)$ /dist/$1 [L]
