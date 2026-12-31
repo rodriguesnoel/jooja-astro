@@ -1,14 +1,19 @@
 ---
-title: "A World of Learning, Laughter & Love | United World Preschool"
-date: "2019-04-17"
-description: "Website design and development for United World Preschool, delivering a warm, informative, and reassuring digital presence for an early childhood education and InfantCare centre."
-author: "noel"
-tags: ["website", "Work", "case study", "education"]
-image: "/images/uploads/2014/04/United-World-Preschool-–-web.jpg"
-imageAlt: "United World Preschool website screenshot"
-ai: "none"
+title: A World of Learning, Laughter & Love | United World Preschool
+date: 2019-04-17
+description: >-
+  Website design and development for United World Preschool, delivering a warm,
+  informative, and reassuring digital presence for an early childhood education
+  and InfantCare centre.
+author: noel
+image: /images/uploads/2014/04/United-World-Preschool-–-web.jpg
+imageAlt: United World Preschool website screenshot
+tags:
+  - website
+  - Work
+  - case-study
+  - education
 ---
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
