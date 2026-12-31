@@ -1,14 +1,20 @@
 ---
 title: "Tuberculosis: The Never-Ending Battle | LKCMedicine"
-date: "2018-09-05"
-description: "A specialty publication produced for the Lee Kong Chian School of Medicine, exploring the ongoing global challenge of tuberculosis and the medical community's response."
-author: "noel"
-tags: ["copywriting", "publication", "Work", "case study", "medical education"]
-image: "/images/uploads/2018/09/LKCMedicine-TB.jpg"
-imageAlt: "LKCMedicine Tuberculosis publication cover"
-ai: "none"
+date: 2018-09-05
+description: >-
+  A specialty publication produced for the Lee Kong Chian School of Medicine,
+  exploring the ongoing global challenge of tuberculosis and the medical
+  community's response.
+author: noel
+image: /images/uploads/2018/09/LKCMedicine-TB.jpg
+imageAlt: LKCMedicine Tuberculosis publication cover
+tags:
+  - copywriting
+  - publication
+  - Work
+  - case-study
+  - medical education
 ---
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
