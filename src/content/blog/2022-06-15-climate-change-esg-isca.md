@@ -1,14 +1,19 @@
 ---
-title: "Climate Change & ESG | ISCA"
-date: "2022-06-15"
-description: "Educational video on Climate Change and ESG reporting produced for the Institute of Singapore Chartered Accountants (ISCA), helping finance professionals navigate evolving sustainability disclosure frameworks."
-author: "noel"
-tags: ["video marketing", "Work", "case study", "financial education"]
-image: "https://img.youtube.com/vi/cxy51z4CJdI/hqdefault.jpg"
-imageAlt: "YouTube video thumbnail for ISCA Climate Change & ESG"
-ai: "none"
+title: Climate Change & ESG | ISCA
+date: 2022-06-15
+description: >-
+  Educational video on Climate Change and ESG reporting produced for the
+  Institute of Singapore Chartered Accountants (ISCA), helping finance
+  professionals navigate evolving sustainability disclosure frameworks.
+author: noel
+image: https://img.youtube.com/vi/cxy51z4CJdI/hqdefault.jpg
+imageAlt: YouTube video thumbnail for ISCA Climate Change & ESG
+tags:
+  - video marketing
+  - Work
+  - case-study
+  - financial education
 ---
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
