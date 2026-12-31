@@ -1,14 +1,20 @@
 ---
-title: "SABRE Corporate Brochure"
-date: "2018-08-31"
-description: "Corporate brochure and pull-up banner design produced for Sabre Information Services, positioning the company as a trusted SME business solutions provider."
-author: "noel"
-tags: ["below-the-line", "copywriting", "Work", "case study", "business solutions"]
-image: "/images/uploads/2018/08/front.jpg"
-imageAlt: "SABRE Corporate Brochure front cover"
-ai: "none"
+title: SABRE Corporate Brochure
+date: 2018-08-31
+description: >-
+  Corporate brochure and pull-up banner design produced for Sabre Information
+  Services, positioning the company as a trusted SME business solutions
+  provider.
+author: noel
+image: /images/uploads/2018/08/front.jpg
+imageAlt: SABRE Corporate Brochure front cover
+tags:
+  - below-the-line
+  - copywriting
+  - Work
+  - case-study
+  - business solutions
 ---
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
