@@ -9,10 +9,10 @@ author: noel
 image: /images/uploads/2018/08/front.jpg
 imageAlt: SABRE Corporate Brochure front cover
 tags:
-  - below-the-line
-  - copywriting
   - Work
   - case-study
+  - below-the-line
+  - copywriting
   - business solutions
 ---
 <script type="application/ld+json">
