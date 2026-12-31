@@ -1,14 +1,19 @@
 ---
-title: "Blockchain Venture Capital | Blufolio"
-date: "2019-09-24"
-description: "Website development for Blufolio, a blockchain-focused venture capital platform, delivering a sleek, high-performance digital presence for the crypto investment space."
-author: "noel"
-tags: ["website", "Work", "case study", "fintech"]
-image: "/images/uploads/2020/03/blufolio-web.jpg"
-imageAlt: "Blufolio website screenshot"
-ai: "none"
+title: Blockchain Venture Capital | Blufolio
+date: 2019-09-24
+description: >-
+  Website development for Blufolio, a blockchain-focused venture capital
+  platform, delivering a sleek, high-performance digital presence for the crypto
+  investment space.
+author: noel
+image: /images/uploads/2020/03/blufolio-web.jpg
+imageAlt: Blufolio website screenshot
+tags:
+  - website
+  - Work
+  - case-study
+  - fintech
 ---
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
