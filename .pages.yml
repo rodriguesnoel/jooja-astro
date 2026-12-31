@@ -26,5 +26,5 @@ content:
         type: rich-text
 
 media:
-  input: public/images/uploads
+  input: public/images/uploads/**
   output: /images/uploads
