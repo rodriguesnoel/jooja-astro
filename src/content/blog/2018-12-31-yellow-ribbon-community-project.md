@@ -10,10 +10,9 @@ image: https://img.youtube.com/vi/8GHQzIZLdNI/hqdefault.jpg
 imageAlt: Yellow Ribbon Community Project 2018
 tags:
   - Work
-  - video marketing
-  - Non-profit
-  - Social Impact
   - case-study
+  - video marketing
+  - non-profit
 ---
 <script type="application/ld+json">
 {
