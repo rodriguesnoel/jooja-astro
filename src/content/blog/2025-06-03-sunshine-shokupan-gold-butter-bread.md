@@ -1,14 +1,19 @@
 ---
-title: "Sunshine Shokupan Gold Butter Bread"
-date: "2025-06-03"
-description: "A multi-format product video campaign produced for Mashwire Pte Ltd, showcasing the USPs of Sunshine's new Shokupan Gold Butter Bread across web and short-form social platforms."
-author: "noel"
-tags: ["video marketing", "Work", "case study", "food & beverage"]
-image: "https://img.youtube.com/vi/9xzNGpOLemU/hqdefault.jpg"
-imageAlt: "YouTube video thumbnail for Sunshine Shokupan Gold Butter Bread"
-ai: "none"
+title: Sunshine Shokupan Gold Butter Bread
+date: 2025-06-03
+description: >-
+  A multi-format product video campaign produced for Mashwire Pte Ltd,
+  showcasing the USPs of Sunshine's new Shokupan Gold Butter Bread across web
+  and short-form social platforms.
+author: noel
+image: https://img.youtube.com/vi/9xzNGpOLemU/hqdefault.jpg
+imageAlt: YouTube video thumbnail for Sunshine Shokupan Gold Butter Bread
+tags:
+  - video marketing
+  - Work
+  - case-study
+  - food & beverage
 ---
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
