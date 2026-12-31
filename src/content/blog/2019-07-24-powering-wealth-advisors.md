@@ -1,14 +1,18 @@
 ---
-title: "Powering Wealth Advisors | Lumiq"
-date: "2019-07-24"
-description: "Website design and development for Lumiq, a fintech platform empowering wealth advisors with advanced digital tools and portfolio management solutions."
-author: "noel"
-tags: ["website", "Work", "case study", "fintech"]
-image: "/images/uploads/2020/03/Lumiq-web.jpg"
-imageAlt: "Lumiq website screenshot"
-ai: "none"
+title: Powering Wealth Advisors | Lumiq
+date: 2019-07-24
+description: >-
+  Website design and development for Lumiq, a fintech platform empowering wealth
+  advisors with advanced digital tools and portfolio management solutions.
+author: noel
+image: /images/uploads/2020/03/Lumiq-web.jpg
+imageAlt: Lumiq website screenshot
+tags:
+  - website
+  - Work
+  - case-study
+  - fintech
 ---
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
