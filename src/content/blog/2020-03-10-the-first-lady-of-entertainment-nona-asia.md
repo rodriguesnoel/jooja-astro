@@ -1,14 +1,19 @@
 ---
-title: "The First Lady of Entertainment – Nona Asia"
-date: "2020-03-10"
-description: "A heritage tribute video produced for Global Cultural Alliance Ltd, honouring the life and legacy of Nona Asiah (Mak Nona), Singapore's 'First Lady of Entertainment' and Cultural Medallion recipient."
-author: "noel"
-tags: ["video marketing", "Work", "case study", "heritage"]
-image: "https://img.youtube.com/vi/4OV3BciyEA8/hqdefault.jpg"
-imageAlt: "YouTube video thumbnail for The First Lady of Entertainment Nona Asia"
-ai: "none"
+title: The First Lady of Entertainment – Nona Asia
+date: 2020-03-10
+description: >-
+  A heritage tribute video produced for Global Cultural Alliance Ltd, honouring
+  the life and legacy of Nona Asiah (Mak Nona), Singapore's 'First Lady of
+  Entertainment' and Cultural Medallion recipient.
+author: noel
+image: https://img.youtube.com/vi/4OV3BciyEA8/hqdefault.jpg
+imageAlt: YouTube video thumbnail for The First Lady of Entertainment Nona Asia
+tags:
+  - video marketing
+  - Work
+  - case-study
+  - heritage
 ---
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
