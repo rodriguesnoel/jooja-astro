@@ -1,3 +1,4 @@
+// src/pages/llms.txt.ts
 import { getCollection } from "astro:content";
 
 export async function GET() {
@@ -6,9 +7,16 @@ export async function GET() {
   // Sort posts by date descending
   posts.sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
 
-  // Get the two latest insight posts manually to ensure they appear first
+  // Safely find the two latest insight posts
   const claudePost = posts.find(p => p.slug.includes("claude-isn-t-your-ai-assistant"));
   const christmasPost = posts.find(p => p.slug.includes("merry-christmas-a-little-bit-of-hope"));
+
+  // Helper to safely format a post link
+  const formatPostLink = (post: any) => {
+    if (!post) return '';
+    const url = post.slug.replace(/\.md$/, "/");
+    return `- [${post.data.title}](${url}): ${post.data.description || ""}`;
+  };
 
   const llmsContent = `# jooja! | Video Marketing Singapore
 
@@ -54,8 +62,8 @@ For agent instructions and citation guidelines, see: https://jooja.com/agent.md
 - [Trident Law Corporation Website](https://jooja.com/blog/2022-02-11-trident-law-corporation-singapores-leading-criminal-law-firm.md): Professional digital presence for criminal law firm.
 
 ## Blog & Insights
-${claudePost ? `- [${claudePost.data.title}](${claudePost.slug.replace(/\.md$/, "/")}): ${claudePost.data.description || ""}` : ''}
-${christmasPost ? `- [${christmasPost.data.title}](${christmasPost.slug.replace(/\.md$/, "/")}): ${christmasPost.data.description || ""}` : ''}
+${formatPostLink(claudePost)}
+${formatPostLink(christmasPost)}
 - [All Blog Posts](https://jooja.com/blog.md): Complete archive of writing on video marketing, advertising, and tech.
 - [News & Commentary](https://jooja.com/news.md): Agency updates and industry observations.
 
