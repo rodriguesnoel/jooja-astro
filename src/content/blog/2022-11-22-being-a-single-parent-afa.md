@@ -1,14 +1,19 @@
 ---
-title: "Being A Single Parent | AFA"
-date: "2022-11-22"
-description: "The main educational video produced for Tickled Media, supporting the Alliance for Action to Strengthen Marriages and Family Relationships (AFA) initiative on single parenting."
-author: "noel"
-tags: ["video marketing", "Work", "case study", "social impact"]
-image: "https://img.youtube.com/vi/C31HjNR9oXY/hqdefault.jpg"
-imageAlt: "YouTube video thumbnail for Being A Single Parent AFA"
-ai: "none"
+title: Being A Single Parent | AFA
+date: 2022-11-22
+description: >-
+  The main educational video produced for Tickled Media, supporting the Alliance
+  for Action to Strengthen Marriages and Family Relationships (AFA) initiative
+  on single parenting.
+author: noel
+image: https://img.youtube.com/vi/C31HjNR9oXY/hqdefault.jpg
+imageAlt: YouTube video thumbnail for Being A Single Parent AFA
+tags:
+  - video marketing
+  - Work
+  - case-study
+  - social impact
 ---
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
