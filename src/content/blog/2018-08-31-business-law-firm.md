@@ -1,14 +1,20 @@
 ---
-title: "A Law Firm for Today's Business Landscape | Barker Henley Global"
-date: "2018-08-31"
-description: "Website design and development for Barker Henley Global, produced in collaboration with Brandcase Pty Ltd, delivering a modern, authoritative digital presence for a corporate law firm."
-author: "noel"
-tags: ["copywriting", "website", "Work", "case study", "legal"]
-image: "/images/uploads/2018/08/barkerhenley-home.jpg"
-imageAlt: "Barker Henley Global website screenshot"
-ai: "none"
+title: A Law Firm for Today's Business Landscape | Barker Henley Global
+date: 2018-08-31
+description: >-
+  Website design and development for Barker Henley Global, produced in
+  collaboration with Brandcase Pty Ltd, delivering a modern, authoritative
+  digital presence for a corporate law firm.
+author: noel
+image: /images/uploads/2018/08/barkerhenley-home.jpg
+imageAlt: Barker Henley Global website screenshot
+tags:
+  - copywriting
+  - website
+  - Work
+  - case-study
+  - legal
 ---
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
