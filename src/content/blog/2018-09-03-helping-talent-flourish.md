@@ -1,14 +1,20 @@
 ---
-title: "Helping Talent Flourish | Candid Intel"
-date: "2018-09-03"
-description: "Website design and development for Candid Intel, produced in collaboration with KR Energy Partners, delivering a clean, professional digital presence for an energy-sector talent and intelligence platform."
-author: "noel"
-tags: ["copywriting", "website", "Work", "case study", "energy"]
-image: "/images/uploads/2018/09/candidintel-home.png"
-imageAlt: "Candid Intel website screenshot"
-ai: "none"
+title: Helping Talent Flourish | Candid Intel
+date: 2018-09-03
+description: >-
+  Website design and development for Candid Intel, produced in collaboration
+  with KR Energy Partners, delivering a clean, professional digital presence for
+  an energy-sector talent and intelligence platform.
+author: noel
+image: /images/uploads/2018/09/candidintel-home.png
+imageAlt: Candid Intel website screenshot
+tags:
+  - copywriting
+  - website
+  - Work
+  - case-study
+  - energy
 ---
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
