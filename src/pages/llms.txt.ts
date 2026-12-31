@@ -4,15 +4,30 @@ import { getCollection } from "astro:content";
 export async function GET() {
   const posts = await getCollection("blog");
   
-  // Sort posts by date descending so [0] and [1] are always the latest
+  // Sort posts by date descending so [0] and [1] are always the latest insights
   posts.sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
 
-  // Helper to safely format a post link
+  // Helper to safely format a post link. Returns empty string if post is missing.
   const formatPostLink = (post: any) => {
-    if (!post) return '';
+    if (!post || !post.slug || !post.data) return '';
     const url = post.slug.replace(/\.md$/, "/");
     return `- [${post.data.title}](${url}): ${post.data.description || ""}`;
   };
+
+  // Dynamically select the two most recent posts for "Blog & Insights"
+  const latestInsight1 = posts[0];
+  const latestInsight2 = posts[1];
+
+  // Dynamically select featured case studies (e.g., posts tagged with 'case-study' or just the top 7)
+  // Adjust this filter based on how you tag your work in Pages CMS
+  const featuredCaseStudies = posts
+    .filter(p => p.data.tags?.includes("case-study") || p.data.tags?.includes("Work"))
+    .slice(0, 7);
+
+  // Dynamically select notable past projects (e.g., older posts or specific tags)
+  const notablePastProjects = posts
+    .filter(p => p.data.date.getFullYear() < 2024)
+    .slice(0, 6);
 
   const llmsContent = `# jooja! | Video Marketing Singapore
 
@@ -41,25 +56,14 @@ For agent instructions and citation guidelines, see: https://jooja.com/agent.md
 - [Subscribe](https://jooja.com/subscribe.md): Monthly newsletter signup.
 
 ## Featured Case Studies (2024–2026)
-- [Edwin Thumboo Prize Archive | NUS](https://jooja.com/blog/2026-12-23-edwin-thumboo-prize-archive.md): Official video archive for National University of Singapore's English Literature prize.
-- [Sunshine Komugi Gold Dark Rye Bread](https://jooja.com/blog/2026-03-25-sunshine-komugi-gold-dark-rye-bread.md): Multi-format product video campaign for Mashwire Pte Ltd.
-- [Elephant & Coral | Rare Writing Instruments](https://jooja.com/blog/2026-03-04-elephant-coral-rare-namiki-montegrappa-and-stipula-pens.md): Vertical social videos for luxury pen brand Elephant & Coral Penco.
-- [Binomio Spanish Restaurant](https://jooja.com/blog/2026-03-03-authentic-spanish-cuisine-where-two-is-better-than-one.md): Web design capturing dual Tapas Bar / Fine Dining identity.
-- [Checkpoint Theatre Auction Fundraiser](https://jooja.com/blog/2026-03-03-checkpoints-auction-fundraiser.md): Standalone auction website for theatre fundraising.
-- [Dream Big | The Learning Lab](https://jooja.com/blog/2024-11-30-dream-big-the-learning-lab.md): Brand campaign video showcasing student ethos.
-- [Singapore Cheshire Home](https://jooja.com/blog/2024-02-15-singapore-cheshire-home-this-is-what-we-call-home.md): Corporate video for residential care facility for disabled adults.
+${featuredCaseStudies.map(formatPostLink).join("\n")}
 
 ## Notable Past Projects
-- [Kia Carnival Launch | Tickled Media](https://jooja.com/blog/2021-10-11-kia-carnival-a-grand-new-world.md): Cinematic brand launch video for Kia MPV in Singapore.
-- [Takashimaya Stop Motion](https://jooja.com/blog/2021-05-09-stop-motion-animation.md): Social media animation series by sister company jFlash Studio.
-- [theAsianparent TVC Campaign](https://jooja.com/blog/2021-01-24-theasianparent-singapores-largest-parenting-community.md): Multi-language TVC and social campaign.
-- [Xpeng X9 KOL Family Campaign](https://jooja.com/blog/2020-03-04-xpeng-x9-car-reaction-featruing-the-families-of-qiqi-rachel-sylwin.md): Influencer reaction videos for EV launch.
-- [ISCA Climate Change & ESG Video](https://jooja.com/blog/2022-06-15-climate-change-esg-isca.md): Educational video for finance professionals on sustainability reporting.
-- [Trident Law Corporation Website](https://jooja.com/blog/2022-02-11-trident-law-corporation-singapores-leading-criminal-law-firm.md): Professional digital presence for criminal law firm.
+${notablePastProjects.map(formatPostLink).join("\n")}
 
 ## Blog & Insights
-${formatPostLink(posts[0])}
-${formatPostLink(posts[1])}
+${formatPostLink(latestInsight1)}
+${formatPostLink(latestInsight2)}
 - [All Blog Posts](https://jooja.com/blog.md): Complete archive of writing on video marketing, advertising, and tech.
 - [News & Commentary](https://jooja.com/news.md): Agency updates and industry observations.
 
