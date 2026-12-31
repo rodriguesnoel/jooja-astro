@@ -1,14 +1,19 @@
 ---
-title: "Singapore Health Equipment Distributor | MT18 Global"
-date: "2019-03-26"
-description: "Website design and development for MT18 Global, a Singapore-based health equipment distributor, delivering a professional digital catalogue and B2B platform."
-author: "noel"
-tags: ["website", "Work", "case study", "healthcare"]
-image: "/images/uploads/2020/03/mt18global-web.jpg"
-imageAlt: "MT18 Global website screenshot"
-ai: "none"
+title: Singapore Health Equipment Distributor | MT18 Global
+date: 2019-03-26
+description: >-
+  Website design and development for MT18 Global, a Singapore-based health
+  equipment distributor, delivering a professional digital catalogue and B2B
+  platform.
+author: noel
+image: /images/uploads/2020/03/mt18global-web.jpg
+imageAlt: MT18 Global website screenshot
+tags:
+  - website
+  - Work
+  - case-study
+  - healthcare
 ---
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
