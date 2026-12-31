@@ -1,8 +1,10 @@
-title: "Claude Isn’t Your AI Assistant. It’s Your Alice Huang.)"
-description: "Anthropic got caught secretly running a spyware operation codenamed "Umber Finch" on your machine. Then, they used the excuse that it was "fraud prevention"."
-canonical: "https://jooja.com/blog/2026-12-31-claude-isn-t-your-ai-assistant-it-s-your-alice-huang/"
-language: "en"
-published: "2026-12-31T00:00:00.000Z"
+---
+title: Claude Isn't Your AI Assistant, It's Your Alice Huang
+description: Anthropic got caught secretly running a spyware operation codenamed Umber Finch on your machine. Then, they used the excuse that it was fraud prevention.
+date: 2026-12-31
+author: noel
+image: /images/uploads/2026/12/claude-is-spyware.jpg
+imageAlt: Abstract representation of AI assistant interface
 ---
 
 [News](https://jooja.com/tags/news/)
@@ -10,7 +12,6 @@ published: "2026-12-31T00:00:00.000Z"
 #Claude Isn’t Your AI Assistant. It’s Your Alice Huang.#
 
 Anthropic got caught secretly running a spyware operation codenamed "Umber Finch" on your machine. Then, they used the excuse that it was "fraud prevention". Oh, pleassse!
-
 
 Claude, the AI app that the Singapore government is offering six months' worth of free subscription, is rifling through your digital underwear drawer.
 
