@@ -9,10 +9,10 @@ author: noel
 image: /images/uploads/2018/09/LKCMedicine_researchBrochure.jpg
 imageAlt: LKCMedicine Transformative Research publication cover
 tags:
+  - Work
   - below-the-line
   - copywriting
   - publication
-  - Work
   - case-study
   - medical education
 ---
