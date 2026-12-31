@@ -1,14 +1,20 @@
 ---
-title: "Why Thousands of People Want to Befriend Simon Mortlock | eFinancial Careers"
-date: "2018-08-08"
-description: "An engaging email marketing campaign (eDM) produced for eFinancial Careers, featuring compelling copy and interactive elements to drive engagement with their online careers portal."
-author: "noel"
-tags: ["copywriting", "interactive", "Work", "case study", "hr"]
-image: "/images/uploads/2012/04/EFC-simon.jpg"
-imageAlt: "eFinancial Careers Simon Mortlock eDM screenshot"
-ai: "none"
+title: Why Thousands of People Want to Befriend Simon Mortlock | eFinancial Careers
+date: 2018-08-08
+description: >-
+  An engaging email marketing campaign (eDM) produced for eFinancial Careers,
+  featuring compelling copy and interactive elements to drive engagement with
+  their online careers portal.
+author: noel
+image: /images/uploads/2012/04/EFC-simon.jpg
+imageAlt: eFinancial Careers Simon Mortlock eDM screenshot
+tags:
+  - copywriting
+  - interactive
+  - Work
+  - case-study
+  - hr
 ---
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
