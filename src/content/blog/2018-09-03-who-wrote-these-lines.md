@@ -1,14 +1,19 @@
 ---
-title: "Who Wrote These Lines? | Screenwriters Association Singapore"
-date: "2018-09-03"
-description: "A5 print advertisement produced for the Screenwriters Association (Singapore), raising awareness and empowering the screenwriting community in Singapore."
-author: "noel"
-tags: ["above-the-line", "copywriting", "Work", "case study", "arts"]
-image: "/images/uploads/2018/09/Screenwriters_A5_Ad.png"
-imageAlt: "Screenwriters Association A5 advertisement"
-ai: "none"
+title: Who Wrote These Lines? | Screenwriters Association Singapore
+date: 2018-09-03
+description: >-
+  A5 print advertisement produced for the Screenwriters Association (Singapore),
+  raising awareness and empowering the screenwriting community in Singapore.
+author: noel
+image: /images/uploads/2018/09/Screenwriters_A5_Ad.png
+imageAlt: Screenwriters Association A5 advertisement
+tags:
+  - above-the-line
+  - copywriting
+  - Work
+  - case-study
+  - arts
 ---
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
