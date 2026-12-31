@@ -1,14 +1,17 @@
 ---
 title: Claude Isn't Your AI Assistant, It's Your Alice Huang
-description: Anthropic got caught secretly running a spyware operation codenamed Umber Finch on your machine. Then, they used the excuse that it was fraud prevention.
 date: 2026-12-31
+description: >-
+  Anthropic got caught secretly running a spyware operation codenamed Umber
+  Finch on your machine. Then, they used the excuse that it was fraud
+  prevention.
 author: noel
 image: /images/uploads/2026/12/claude-is-spyware.jpg
 imageAlt: Abstract representation of AI assistant interface
+tags:
+  - News
+  - diatribe
 ---
-
-[News](https://jooja.com/tags/news/)
-
 #Claude Isn’t Your AI Assistant. It’s Your Alice Huang.#
 
 Anthropic got caught secretly running a spyware operation codenamed "Umber Finch" on your machine. Then, they used the excuse that it was "fraud prevention". Oh, pleassse!
