@@ -8,10 +8,10 @@ author: noel
 image: https://img.youtube.com/vi/RU9mqC7RmSo/hqdefault.jpg
 imageAlt: YouTube video thumbnail for Borouge Ethics in Business
 tags:
-  - copywriting
-  - video marketing
   - Work
   - case-study
+  - copywriting
+  - video marketing
   - corporate training
 ---
 <script type="application/ld+json">
