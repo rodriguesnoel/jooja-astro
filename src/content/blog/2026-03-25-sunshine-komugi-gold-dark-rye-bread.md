@@ -1,14 +1,19 @@
 ---
 title: "Sunshine Komugi Gold Dark Rye Bread: Multi-Format Product Video Campaign"
-date: "2026-03-25"
-description: "A comprehensive multi-format video campaign for Mashwire Pte Ltd, showcasing the USPs of Sunshine Komugi Gold Dark Rye Bread across web and short-form social platforms."
-author: "noel"
-tags: ["video marketing", "Work", "case study", "food & beverage"]
-image: "https://img.youtube.com/vi/eF-oVim5dSk/hqdefault.jpg"
-imageAlt: "YouTube video thumbnail for Sunshine Komugi Gold Dark Rye Bread"
-ai: "none"
+date: 2026-03-25
+description: >-
+  A comprehensive multi-format video campaign for Mashwire Pte Ltd, showcasing
+  the USPs of Sunshine Komugi Gold Dark Rye Bread across web and short-form
+  social platforms.
+author: noel
+image: https://img.youtube.com/vi/eF-oVim5dSk/hqdefault.jpg
+imageAlt: YouTube video thumbnail for Sunshine Komugi Gold Dark Rye Bread
+tags:
+  - video marketing
+  - Work
+  - case-study
+  - food & beverage
 ---
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
