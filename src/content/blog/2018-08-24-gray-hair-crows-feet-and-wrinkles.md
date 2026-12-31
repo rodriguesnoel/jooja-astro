@@ -1,14 +1,20 @@
 ---
-title: "Gray Hair, Crow's Feet and Wrinkles | eFinancial Careers"
-date: "2018-08-24"
-description: "A 3-part email marketing campaign (eDM) produced for eFinancial Careers, using witty copy and strong visuals to reframe experience and maturity as assets in the finance industry."
-author: "noel"
-tags: ["copywriting", "interactive", "Work", "case study", "hr"]
-image: "/images/uploads/2012/04/EFC-branding01.jpg"
-imageAlt: "eFinancial Careers Branding eDM screenshot"
-ai: "none"
+title: Gray Hair, Crow's Feet and Wrinkles | eFinancial Careers
+date: 2018-08-24
+description: >-
+  A 3-part email marketing campaign (eDM) produced for eFinancial Careers, using
+  witty copy and strong visuals to reframe experience and maturity as assets in
+  the finance industry.
+author: noel
+image: /images/uploads/2012/04/EFC-branding01.jpg
+imageAlt: eFinancial Careers Branding eDM screenshot
+tags:
+  - copywriting
+  - interactive
+  - Work
+  - case-study
+  - hr
 ---
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
