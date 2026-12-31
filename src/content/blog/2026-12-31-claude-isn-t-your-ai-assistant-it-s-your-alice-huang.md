@@ -22,7 +22,7 @@ Anthropic has been caught embedding a hidden, data-collection spyware inside its
 
 If you value your digital privacy even a fraction, it's time to uninstall. Immediately!
 
-## THE "HARMLESS" SNOOPING LIST:
+### THE "HARMLESS" SNOOPING LIST:
 
 Here's what Claude extracted that Anthropic’s engineers have desperately tried to reassure us that the module didn’t read the actual text of our chats. How kind of them.
 
@@ -36,7 +36,7 @@ The spyware executed 153 native system queries and generated a 136-field report 
 - **Enterprise &amp; Virtualization Flags:** It checked if your device was managed by an employer or school, and scanned for virtual machines or tools designed to disguise a device’s identity.
 - **Behavioural Telemetry:** It counted your mouse clicks and keystrokes for five seconds. Much like a stalker saying, "Don't worry, I didn't read your diary, I just counted the pages."
 
-## THE "FRAUD PREVENTION" FAIRY TALE
+### THE "FRAUD PREVENTION" FAIRY TALE
 
 Following public backlash, Anthropic engineer, **Addy Osmani**, popped onto X to apologise, while CEO [**Dario Amodei**](https://www.reddit.com/r/ArtificialInteligence/comments/1wfvw9t/i_am_sick_and_tired_of_dario_amodei_constantly/) hid in his bunker.
 
@@ -44,7 +44,7 @@ Addy first claimed that this was merely a "test" to catch account farms and peop
 
 No one, not a single company, combats account reselling by silently executing 153 invasive system queries on the personal laptops of their users. It's like a restaurant defending a health code violation by saying, "But we didn't poison the water!"
 
-## A HISTORY OF CRIMES
+### A HISTORY OF CRIMES
 
 Let’s be perfectly clear: this is not a one-off blunder. This is a pattern.
 
@@ -52,7 +52,7 @@ In July 2026, Anthropic was forced to remove similar hidden tracking code from i
 
 When a company repeatedly relies on covert, encrypted binaries to police its users, it reveals a corporate culture that believes transparency is only for people who don’t know how to hide code in a .bin file.
 
-## ¡STOP USING CLAUDE &amp; CHATGPT!
+### ¡STOP USING CLAUDE &amp; CHATGPT!
 
 Enough is enough! Stop feeding your data, your hardware specs, and your [fetishes](https://thevarsity.ca/2023/02/12/do-we-get-fetishes-from-our-parents/) into the closed, black-box ecosystems of Claude and ChatGPT.
 
