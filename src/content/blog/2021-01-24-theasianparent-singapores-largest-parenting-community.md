@@ -1,14 +1,18 @@
 ---
-title: "theAsianparent | Singapore's Largest Parenting Community"
-date: "2021-01-24"
-description: "Multi-language TVC and social media campaign for theAsianparent, Singapore's largest parenting community app, produced for Tickled Media."
-author: "noel"
-tags: ["video marketing", "Work", "case study", "media"]
-image: "https://img.youtube.com/vi/Wx96NeM0seM/hqdefault.jpg"
-imageAlt: "YouTube video thumbnail for theAsianparent TVC"
-ai: "none"
+title: theAsianparent | Singapore's Largest Parenting Community
+date: 2021-01-24
+description: >-
+  Multi-language TVC and social media campaign for theAsianparent, Singapore's
+  largest parenting community app, produced for Tickled Media.
+author: noel
+image: https://img.youtube.com/vi/Wx96NeM0seM/hqdefault.jpg
+imageAlt: YouTube video thumbnail for theAsianparent TVC
+tags:
+  - video marketing
+  - Work
+  - case-study
+  - media
 ---
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
