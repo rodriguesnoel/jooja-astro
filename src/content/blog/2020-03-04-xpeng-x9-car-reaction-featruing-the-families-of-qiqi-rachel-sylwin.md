@@ -1,14 +1,19 @@
 ---
-title: "Xpeng X9 Car Reaction | KOL Family Campaign"
-date: "2020-03-04"
-description: "A multi-part KOL reaction video campaign produced for Mashwire Pte Ltd, featuring the families of influencers Qiqi, Rachel, and Sylwin experiencing the Xpeng X9 electric vehicle."
-author: "noel"
-tags: ["video marketing", "Work", "case study", "automotive"]
-image: "https://img.youtube.com/vi/ihQIHhcT2Is/hqdefault.jpg"
-imageAlt: "YouTube video thumbnail for Xpeng X9 Car Reaction"
-ai: "none"
+title: Xpeng X9 Car Reaction | KOL Family Campaign
+date: 2020-03-04
+description: >-
+  A multi-part KOL reaction video campaign produced for Mashwire Pte Ltd,
+  featuring the families of influencers Qiqi, Rachel, and Sylwin experiencing
+  the Xpeng X9 electric vehicle.
+author: noel
+image: https://img.youtube.com/vi/ihQIHhcT2Is/hqdefault.jpg
+imageAlt: YouTube video thumbnail for Xpeng X9 Car Reaction
+tags:
+  - video marketing
+  - Work
+  - case-study
+  - automotive
 ---
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
