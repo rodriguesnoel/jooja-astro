@@ -1,14 +1,21 @@
 ---
-title: "Capturing Milestones and Memories | LKCMedicine Heritage Centre"
-date: "2018-09-06"
-description: "A specialty publication produced for the Lee Kong Chian School of Medicine, documenting the history and heritage of the institution and its role in shaping Singapore's medical community."
-author: "noel"
-tags: ["below-the-line", "copywriting", "publication", "Work", "case study", "medical education"]
-image: "/images/uploads/2018/09/LKCMedicine-HeritageCentre.jpg"
-imageAlt: "LKCMedicine Heritage Centre publication cover"
-ai: "none"
+title: Capturing Milestones and Memories | LKCMedicine Heritage Centre
+date: 2018-09-06
+description: >-
+  A specialty publication produced for the Lee Kong Chian School of Medicine,
+  documenting the history and heritage of the institution and its role in
+  shaping Singapore's medical community.
+author: noel
+image: /images/uploads/2018/09/LKCMedicine-HeritageCentre.jpg
+imageAlt: LKCMedicine Heritage Centre publication cover
+tags:
+  - below-the-line
+  - copywriting
+  - publication
+  - Work
+  - case-study
+  - medical education
 ---
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
