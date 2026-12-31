@@ -1,14 +1,18 @@
 ---
-title: "Lumine Singapore Video Marketing"
-date: "2020-02-20"
-description: "A comprehensive video marketing campaign produced for Kloo Pte Ltd, featuring a series of videos leading up to the official launch of Lumine Singapore."
-author: "noel"
-tags: ["video marketing", "Work", "case study", "tech"]
-image: "https://img.youtube.com/vi/g5i8M-rtHC0/hqdefault.jpg"
-imageAlt: "YouTube video thumbnail for Lumine Singapore"
-ai: "none"
+title: Lumine Singapore Video Marketing
+date: 2020-02-20
+description: >-
+  A comprehensive video marketing campaign produced for Kloo Pte Ltd, featuring
+  a series of videos leading up to the official launch of Lumine Singapore.
+author: noel
+image: https://img.youtube.com/vi/g5i8M-rtHC0/hqdefault.jpg
+imageAlt: YouTube video thumbnail for Lumine Singapore
+tags:
+  - video marketing
+  - Work
+  - case-study
+  - tech
 ---
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
