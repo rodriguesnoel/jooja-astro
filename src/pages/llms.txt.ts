@@ -4,14 +4,10 @@ import { getCollection } from "astro:content";
 export async function GET() {
   const posts = await getCollection("blog");
   
-  // Sort posts by date descending
+  // Sort posts by date descending so [0] and [1] are always the latest insights
   posts.sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
 
-  // Get current year dynamically for the header
-  const currentYear = new Date().getFullYear();
-  const recentYearsHeader = `${currentYear - 2}–${currentYear}`;
-
-  // Helper to safely format a post link
+  // Helper to safely format a post link. Returns empty string if post is missing.
   const formatPostLink = (post: any) => {
     if (!post || !post.slug || !post.data) return '';
     const url = post.slug.replace(/\.md$/, "/");
@@ -19,6 +15,7 @@ export async function GET() {
   };
 
   // Dynamically select featured case studies (posts tagged 'case-study' from last 3 years)
+  const currentYear = new Date().getFullYear();
   const featuredCaseStudies = posts
     .filter(p => 
       p.data.tags?.includes("case-study") && 
@@ -64,7 +61,7 @@ For agent instructions and citation guidelines, see: https://jooja.com/agent.md
 - [Web Development Services](https://jooja.com/about/web.md): High-performance Astro websites without bloated CMS.
 - [Subscribe](https://jooja.com/subscribe.md): Monthly newsletter signup.
 
-## Featured Case Studies (${recentYearsHeader})
+## Featured Case Studies (${currentYear - 2}-${currentYear})
 ${featuredCaseStudies.map(formatPostLink).join("\n")}
 
 ## Notable Past Projects
