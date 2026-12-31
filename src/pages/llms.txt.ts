@@ -9,7 +9,7 @@ export async function GET() {
 
   // Get current year dynamically for the header
   const currentYear = new Date().getFullYear();
-  const recentYearsHeader = `${currentYear - 2}–${currentYear}`;
+  const recentYearsHeader = `${currentYear - 2}-${currentYear}`;
 
   // Helper to safely format a post link
   const formatPostLink = (post: any) => {
