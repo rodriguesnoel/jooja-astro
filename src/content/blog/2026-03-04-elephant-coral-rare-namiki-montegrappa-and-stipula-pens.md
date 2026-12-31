@@ -1,14 +1,19 @@
 ---
-title: "Elephant & Coral | Rare Namiki, Montegrappa & Stipula Product Videos"
-date: "2026-03-04"
-description: "A series of short-form vertical product videos for Elephant & Coral Penco, showcasing rare, out-of-production fine writing instruments from Namiki, Montegrappa, and Stipula for social media audiences."
-author: "noel"
-tags: ["video marketing", "Work", "case study", "luxury goods"]
-image: "https://img.youtube.com/vi/79ZJVsoftZo/hqdefault.jpg"
-imageAlt: "YouTube video thumbnail for Elephant & Coral rare pens"
-ai: "none"
+title: Elephant & Coral | Rare Namiki, Montegrappa & Stipula Product Videos
+date: 2026-03-04
+description: >-
+  A series of short-form vertical product videos for Elephant & Coral Penco,
+  showcasing rare, out-of-production fine writing instruments from Namiki,
+  Montegrappa, and Stipula for social media audiences.
+author: noel
+image: https://img.youtube.com/vi/79ZJVsoftZo/hqdefault.jpg
+imageAlt: YouTube video thumbnail for Elephant & Coral rare pens
+tags:
+  - video marketing
+  - Work
+  - case-study
+  - luxury goods
 ---
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
