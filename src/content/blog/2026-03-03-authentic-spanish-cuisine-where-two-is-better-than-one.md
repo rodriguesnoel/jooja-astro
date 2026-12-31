@@ -1,14 +1,19 @@
 ---
-title: "Authentic Spanish Cuisine Where Two is Better Than One | Binomio"
-date: "2026-03-03"
-description: "Website design and development for Binomio Spanish Restaurant, capturing its unique dual identity as both a casual Tapas Bar and an elegant Fine Dining restaurant."
-author: "noel"
-tags: ["website", "Work", "case study", "f&b"]
-image: "/images/uploads/2026/03/binomio.jpg"
-imageAlt: "Binomio Spanish Restaurant website screenshot"
-ai: "none"
+title: Authentic Spanish Cuisine Where Two is Better Than One | Binomio
+date: 2026-03-03
+description: >-
+  Website design and development for Binomio Spanish Restaurant, capturing its
+  unique dual identity as both a casual Tapas Bar and an elegant Fine Dining
+  restaurant.
+author: noel
+image: /images/uploads/2026/03/binomio.jpg
+imageAlt: Binomio Spanish Restaurant website screenshot
+tags:
+  - website
+  - Work
+  - case-study
+  - f&b
 ---
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
