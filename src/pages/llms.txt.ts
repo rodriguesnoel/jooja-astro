@@ -4,30 +4,39 @@ import { getCollection } from "astro:content";
 export async function GET() {
   const posts = await getCollection("blog");
   
-  // Sort posts by date descending so [0] and [1] are always the latest insights
+  // Sort posts by date descending
   posts.sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
 
-  // Helper to safely format a post link. Returns empty string if post is missing.
+  // Get current year dynamically for the header
+  const currentYear = new Date().getFullYear();
+  const recentYearsHeader = `${currentYear - 2}–${currentYear}`;
+
+  // Helper to safely format a post link
   const formatPostLink = (post: any) => {
     if (!post || !post.slug || !post.data) return '';
     const url = post.slug.replace(/\.md$/, "/");
     return `- [${post.data.title}](${url}): ${post.data.description || ""}`;
   };
 
-  // Dynamically select the two most recent posts for "Blog & Insights"
-  const latestInsight1 = posts[0];
-  const latestInsight2 = posts[1];
-
-  // Dynamically select featured case studies (e.g., posts tagged with 'case-study' or just the top 7)
-  // Adjust this filter based on how you tag your work in Pages CMS
+  // Dynamically select featured case studies (posts tagged 'case-study' from last 3 years)
   const featuredCaseStudies = posts
-    .filter(p => p.data.tags?.includes("case-study") || p.data.tags?.includes("Work"))
+    .filter(p => 
+      p.data.tags?.includes("case-study") && 
+      p.data.date.getFullYear() >= (currentYear - 2)
+    )
     .slice(0, 7);
 
-  // Dynamically select notable past projects (e.g., older posts or specific tags)
+  // Dynamically select notable past projects (posts tagged 'Work' older than 3 years)
   const notablePastProjects = posts
-    .filter(p => p.data.date.getFullYear() < 2024)
+    .filter(p => 
+      p.data.tags?.includes("Work") && 
+      p.data.date.getFullYear() < (currentYear - 2)
+    )
     .slice(0, 6);
+
+  // Get the two most recent posts for "Blog & Insights"
+  const latestInsight1 = posts[0];
+  const latestInsight2 = posts[1];
 
   const llmsContent = `# jooja! | Video Marketing Singapore
 
@@ -55,7 +64,7 @@ For agent instructions and citation guidelines, see: https://jooja.com/agent.md
 - [Web Development Services](https://jooja.com/about/web.md): High-performance Astro websites without bloated CMS.
 - [Subscribe](https://jooja.com/subscribe.md): Monthly newsletter signup.
 
-## Featured Case Studies (2024–2026)
+## Featured Case Studies (${recentYearsHeader})
 ${featuredCaseStudies.map(formatPostLink).join("\n")}
 
 ## Notable Past Projects
