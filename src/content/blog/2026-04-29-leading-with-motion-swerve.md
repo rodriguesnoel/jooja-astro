@@ -1,14 +1,18 @@
 ---
-title: "Leading with Motion | Swerve"
-date: "2023-04-29"
-description: "Website design and development for Swerve, an investment firm, delivering a professional digital presence focused on clarity and market insights."
-author: "noel"
-tags: ["website", "Work", "case study", "finance"]
-image: "/images/uploads/2023/04/swerve.jpg"
-imageAlt: "Swerve investment firm website screenshot"
-ai: "none"
+title: Leading with Motion | Swerve
+date: 2023-04-29
+description: >-
+  Website design and development for Swerve, an investment firm, delivering a
+  professional digital presence focused on clarity and market insights.
+author: noel
+image: /images/uploads/2023/04/swerve.jpg
+imageAlt: Swerve investment firm website screenshot
+tags:
+  - website
+  - Work
+  - case-study
+  - finance
 ---
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
