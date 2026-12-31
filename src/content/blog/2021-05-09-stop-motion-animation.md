@@ -1,14 +1,19 @@
 ---
-title: "Stop Motion Animation | Takashimaya"
-date: "2021-05-09"
-description: "A comprehensive series of stop-motion animation videos produced for Takashimaya Shopping Centre's Facebook and Instagram promotional campaigns, created by sister company jFlash Studio."
-author: "noel"
-tags: ["video marketing", "Work", "case study", "retail"]
-image: "https://img.youtube.com/vi/WxKmH1k3lKc/hqdefault.jpg"
-imageAlt: "YouTube video thumbnail for Takashimaya Stop Motion Animation"
-ai: "none"
+title: Stop Motion Animation | Takashimaya
+date: 2021-05-09
+description: >-
+  A comprehensive series of stop-motion animation videos produced for
+  Takashimaya Shopping Centre's Facebook and Instagram promotional campaigns,
+  created by sister company jFlash Studio.
+author: noel
+image: https://img.youtube.com/vi/WxKmH1k3lKc/hqdefault.jpg
+imageAlt: YouTube video thumbnail for Takashimaya Stop Motion Animation
+tags:
+  - video marketing
+  - Work
+  - case-study
+  - retail
 ---
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
