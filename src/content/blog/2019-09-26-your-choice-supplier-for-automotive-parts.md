@@ -1,14 +1,18 @@
 ---
-title: "Your Choice Supplier for Automotive Parts | Lintrex"
-date: "2019-09-26"
-description: "Website design and development for Lintrex Pte Ltd, delivering a comprehensive, B2B-focused digital catalogue for an automotive parts supplier."
-author: "noel"
-tags: ["website", "Work", "case study", "automotive"]
-image: "/images/uploads/2020/03/Lintrex-web.jpg"
-imageAlt: "Lintrex website screenshot"
-ai: "none"
+title: Your Choice Supplier for Automotive Parts | Lintrex
+date: 2019-09-26
+description: >-
+  Website design and development for Lintrex Pte Ltd, delivering a
+  comprehensive, B2B-focused digital catalogue for an automotive parts supplier.
+author: noel
+image: /images/uploads/2020/03/Lintrex-web.jpg
+imageAlt: Lintrex website screenshot
+tags:
+  - website
+  - Work
+  - case-study
+  - automotive
 ---
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
