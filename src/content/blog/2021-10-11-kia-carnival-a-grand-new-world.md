@@ -1,14 +1,19 @@
 ---
-title: "Kia Carnival | A Grand New World"
-date: "2021-10-11"
-description: "Brand launch video for the Kia Carnival MPV in Singapore, produced for Tickled Media, positioning the all-new Carnival as a premium family vehicle with cinematic storytelling."
-author: "noel"
-tags: ["video marketing", "Work", "case study", "automotive"]
-image: "https://img.youtube.com/vi/QqG5mAeEy7A/hqdefault.jpg"
-imageAlt: "YouTube video thumbnail for Kia Carnival A Grand New World"
-ai: "none"
+title: Kia Carnival | A Grand New World
+date: 2021-10-11
+description: >-
+  Brand launch video for the Kia Carnival MPV in Singapore, produced for Tickled
+  Media, positioning the all-new Carnival as a premium family vehicle with
+  cinematic storytelling.
+author: noel
+image: https://img.youtube.com/vi/QqG5mAeEy7A/hqdefault.jpg
+imageAlt: YouTube video thumbnail for Kia Carnival A Grand New World
+tags:
+  - video marketing
+  - Work
+  - case-study
+  - automotive
 ---
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
