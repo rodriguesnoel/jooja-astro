@@ -8,9 +8,9 @@ author: noel
 image: /images/uploads/2018/09/Screenwriters_A5_Ad.png
 imageAlt: Screenwriters Association A5 advertisement
 tags:
+  - Work
   - above-the-line
   - copywriting
-  - Work
   - case-study
   - arts
 ---
