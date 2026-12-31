@@ -1,14 +1,18 @@
 ---
-title: "Dream Big | The Learning Lab"
-date: "2024-11-30"
-description: "Brand campaign video produced for Tickled Media, showcasing The Learning Lab's ethos and inspiring students to 'Dream Big'."
-author: "noel"
-tags: ["video marketing", "Work", "case study", "education"]
-image: "https://img.youtube.com/vi/XcJfqaE-vp8/hqdefault.jpg"
-imageAlt: "YouTube video thumbnail for Dream Big The Learning Lab"
-ai: "none"
+title: Dream Big | The Learning Lab
+date: 2024-11-30
+description: >-
+  Brand campaign video produced for Tickled Media, showcasing The Learning Lab's
+  ethos and inspiring students to 'Dream Big'.
+author: noel
+image: https://img.youtube.com/vi/XcJfqaE-vp8/hqdefault.jpg
+imageAlt: YouTube video thumbnail for Dream Big The Learning Lab
+tags:
+  - video marketing
+  - Work
+  - case-study
+  - education
 ---
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
