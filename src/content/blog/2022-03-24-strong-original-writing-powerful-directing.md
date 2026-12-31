@@ -1,14 +1,18 @@
 ---
-title: "Multi-disciplinary Storytellers | Checkpoint Theatre"
-date: "2022-03-24"
-description: "Website design and development for Checkpoint Theatre, a Singapore-based theatre company known for strong original writing and powerful directing."
-author: "noel"
-tags: ["website", "Work", "case study", "arts"]
-image: "/images/uploads/2020/03/CheckpointTheatre_webste.jpg"
-imageAlt: "Checkpoint Theatre website screenshot"
-ai: "none"
+title: Multi-disciplinary Storytellers | Checkpoint Theatre
+date: 2022-03-24
+description: >-
+  Website design and development for Checkpoint Theatre, a Singapore-based
+  theatre company known for strong original writing and powerful directing.
+author: noel
+image: /images/uploads/2020/03/CheckpointTheatre_webste.jpg
+imageAlt: Checkpoint Theatre website screenshot
+tags:
+  - website
+  - Work
+  - case-study
+  - arts
 ---
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
