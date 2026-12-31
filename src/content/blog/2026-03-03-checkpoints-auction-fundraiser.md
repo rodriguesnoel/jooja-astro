@@ -1,14 +1,18 @@
 ---
-title: "Checkpoint's Auction Fundraiser"
-date: "2026-03-03"
-description: "Standalone auction website development for Checkpoint Theatre's annual fundraiser, supporting new work development and theatre production."
-author: "noel"
-tags: ["website", "Work", "case study", "arts"]
-image: "/images/uploads/2026/03/checkpointCelebrates.jpg"
-imageAlt: "Checkpoint Theatre Auction Fundraiser website screenshot"
-ai: "none"
+title: Checkpoint's Auction Fundraiser
+date: 2026-03-03
+description: >-
+  Standalone auction website development for Checkpoint Theatre's annual
+  fundraiser, supporting new work development and theatre production.
+author: noel
+image: /images/uploads/2026/03/checkpointCelebrates.jpg
+imageAlt: Checkpoint Theatre Auction Fundraiser website screenshot
+tags:
+  - website
+  - Work
+  - case-study
+  - arts
 ---
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
