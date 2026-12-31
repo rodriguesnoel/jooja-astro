@@ -1,76 +1,36 @@
 ---
-title: About the house
-description: A 1934 brick semi, what it used when I moved in, and what I set out to do with it.
-image: /images/blog/house-front.webp
+title: About jooja! | Video Marketing Singapore
+description: jooja! is a Singapore-based video marketing agency and multidisciplinary storyteller with over 30 years of experience. We specialise in corporate video production, content creation, multidisciplinary storytelling, and high-performance web development using Astro. We provide sticky solutions that work.
 sections:
   - type: intro
-    eyebrow: About
-    heading: A cold house, *a notebook* and four winters.
-    text: Sarking is named after the boards laid under roof slates — the layer nobody sees that does a lot of the work.
+    eyebrow: About Us
+    heading: It's only *creative* if it *sells*!
+    text: jooja! is a multidisciplinary studio that specialises in [video marketing](/about/video) and [web development](/about/web). We are in essence storytellers who provide sticky solutions that work.
   - type: image
-    image: /images/blog/street.webp
-    imageAlt: A street of 1930s brick semi-detached houses at winter dusk, a few windows lit.
+    image: /images/about-singapore-space.jpg
+    imageAlt: jooja! creative studio workspace in Singapore
     size: wide
-    ratio: panorama
-    caption: The street. Ours is the fourth bay window from the left.
+    ratio: landscape
+    caption: Our creative space in Singapore.
   - type: rich-text
     layout: margin
-    eyebrow: The house
-    heading: What I started with
+    eyebrow: Background
+    heading: Once upon a time
     text: |
-      A three-bedroom semi, built in 1934, with solid nine-inch brick walls, a hipped clay-tile roof, suspended timber floors downstairs and single-glazed sash windows at the back. A gas boiler from 2009. An energy rating of E.
-
-      In the first full year it used 19,960 kWh of gas and electricity and cost £2,410 to run. The hallway was 13 °C on a February morning with the heating on.
-  - type: stats
-    title: Then and now
-    items:
-      - value: "19,960"
-        label: kWh a year when I moved in (2022)
-      - value: "6,465"
-        label: kWh in 2025
-        change: "−68%"
-        trend: good
-      - value: "£1,190"
-        label: running cost in 2025
-        change: "−£1,220"
-        trend: good
-      - value: 19 °C
-        label: the hallway on the same February morning
-    source: Meter readings and bills. Prices are what I paid, not an average.
-  - type: timeline
-    title: What was done, when
-    items:
-      - date: Feb 2023
-        title: Thermal survey
-        text: A borrowed camera and a cold night showed where the heat went.
-      - date: Mar 2023
-        title: Draughts
-        text: Twelve small fixes for £214.
-      - date: Jun 2023
-        title: Loft
-        text: 300 mm of sheep's wool over the old fibreglass.
-      - date: Sep 2023
-        title: Flow temperature down
-        text: The boiler turned down to 55 °C to see what the radiators could do.
-      - date: Jul 2024
-        title: Heat pump
-        text: A 7 kW air-source unit; two radiators upsized.
-      - date: Apr 2025
-        title: Solar
-        text: Ten panels on the north-east slope.
-      - date: Aug 2026
-        title: Internal wall insulation
-        text: Wood-fibre board on the two coldest walls.
-  - type: author
-    author: noel
-    heading: Who writes it
+      We started in 2004 with print. When print faded, we learned web. And when social media blew up, we got into video. Still, what matters most is storytelling. Not just any stories, but narratives that make sense of the data and move people to act.
+  - type: rich-text
+    layout: margin
+    eyebrow: Who Are We
+    heading: ¡Hola, amigos!
+    text: |
+      Meet Noel and Chris, the folks behind jooja! Noel writes, art-directs, and edits. Turning ideas into sharp, useful stories. Chris handles branding and marketing, making sure those stories land with the right people. Different skills, same instinct: honest, sticky, and built to move people to act.
   - type: faq
     title: Questions people ask
     items:
-      - question: Are the numbers real?
-        answer: In this template, no — Sarking, the house and its people are invented to show what the blog can do. On your own blog, they would be.
-      - question: Do you take money from installers?
-        answer: No. Nothing here is sponsored, and nothing links to a shop.
-      - question: Can I use your charts?
-        answer: Yes. Every chart has its numbers in a table under it, and every post has a [Markdown version](/blog/a-year-of-meter-readings.md) you can copy.
+      - question: What services does jooja! offer?
+        answer: jooja! specialises in video marketing, content creation, and web development. We help brands connect, engage, and convert through compelling storytelling.
+      - question: How can I get in touch?
+        answer: You can reach out directly to either [Chris](mailto:chris@jooja.com) or [Noel](mailto:noel@jooja.com).
+      - question: Where are you based?
+        answer: jooja! is based in Singapore, working with clients globally.
 ---
