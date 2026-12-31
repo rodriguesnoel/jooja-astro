@@ -1,14 +1,19 @@
 ---
-title: "Trailer for Being A Single Parent"
-date: "2022-11-21"
-description: "A campaign trailer produced for Tickled Media, supporting the Alliance for Action to Strengthen Marriages and Family Relationships (AFA) initiative on single parenting."
-author: "noel"
-tags: ["video marketing", "Work", "case study", "social impact"]
-image: "https://img.youtube.com/vi/rOcWKvDjx78/hqdefault.jpg"
-imageAlt: "YouTube video thumbnail for Trailer for Being A Single Parent"
-ai: "none"
+title: Trailer for Being A Single Parent
+date: 2022-11-21
+description: >-
+  A campaign trailer produced for Tickled Media, supporting the Alliance for
+  Action to Strengthen Marriages and Family Relationships (AFA) initiative on
+  single parenting.
+author: noel
+image: https://img.youtube.com/vi/rOcWKvDjx78/hqdefault.jpg
+imageAlt: YouTube video thumbnail for Trailer for Being A Single Parent
+tags:
+  - video marketing
+  - Work
+  - case-study
+  - social impact
 ---
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
