@@ -1,14 +1,20 @@
 ---
-title: "Edwin Thumboo Prize Archive | NUS (2023–2026)"
-date: "2026-12-23"
-description: "The official video archive of the Edwin Thumboo Prize, produced for the National University of Singapore. Celebrating pre-university excellence in English Literature through cinematic ceremony coverage and winner speeches."
-author: "noel"
-tags: ["Work", "video marketing", "Arts", "Education", "Case Study"]
-image: "https://img.youtube.com/vi/6x9v6Ny2tro/hqdefault.jpg"
-imageAlt: "Edwin Thumboo Prize 2026 Event Highlight"
-ai: "none"
+title: Edwin Thumboo Prize Archive | NUS (2023–2026)
+date: 2026-12-23
+description: >-
+  The official video archive of the Edwin Thumboo Prize, produced for the
+  National University of Singapore. Celebrating pre-university excellence in
+  English Literature through cinematic ceremony coverage and winner speeches.
+author: noel
+image: https://img.youtube.com/vi/6x9v6Ny2tro/hqdefault.jpg
+imageAlt: Edwin Thumboo Prize 2026 Event Highlight
+tags:
+  - Work
+  - video marketing
+  - Arts
+  - Education
+  - case-study
 ---
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
