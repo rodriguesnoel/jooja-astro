@@ -1,14 +1,21 @@
 ---
-title: "Transformative Research | LKCMedicine"
-date: "2018-09-18"
-description: "A specialty publication produced for the Lee Kong Chian School of Medicine, highlighting the institution's commitment to groundbreaking medical research and innovation."
-author: "noel"
-tags: ["below-the-line", "copywriting", "publication", "Work", "case study", "medical education"]
-image: "/images/uploads/2018/09/LKCMedicine_researchBrochure.jpg"
-imageAlt: "LKCMedicine Transformative Research publication cover"
-ai: "none"
+title: Transformative Research | LKCMedicine
+date: 2018-09-18
+description: >-
+  A specialty publication produced for the Lee Kong Chian School of Medicine,
+  highlighting the institution's commitment to groundbreaking medical research
+  and innovation.
+author: noel
+image: /images/uploads/2018/09/LKCMedicine_researchBrochure.jpg
+imageAlt: LKCMedicine Transformative Research publication cover
+tags:
+  - below-the-line
+  - copywriting
+  - publication
+  - Work
+  - case-study
+  - medical education
 ---
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
