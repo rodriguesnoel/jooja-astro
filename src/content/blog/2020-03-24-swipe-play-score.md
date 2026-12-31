@@ -1,14 +1,18 @@
 ---
-title: "Swipe, Play, Score | Footsy"
-date: "2020-03-24"
-description: "Website design and development for Footsy.app, a football-focused social platform, delivering a clean, mobile-first user experience."
-author: "noel"
-tags: ["website", "Work", "case study", "tech"]
-image: "/images/uploads/2020/03/Footsy-App-web.jpg"
-imageAlt: "Footsy.app website screenshot"
-ai: "none"
+title: Swipe, Play, Score | Footsy
+date: 2020-03-24
+description: >-
+  Website design and development for Footsy.app, a football-focused social
+  platform, delivering a clean, mobile-first user experience.
+author: noel
+image: /images/uploads/2020/03/Footsy-App-web.jpg
+imageAlt: Footsy.app website screenshot
+tags:
+  - website
+  - Work
+  - case-study
+  - tech
 ---
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
