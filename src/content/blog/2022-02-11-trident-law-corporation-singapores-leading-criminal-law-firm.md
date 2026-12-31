@@ -1,14 +1,19 @@
 ---
-title: "Trident Law Corporation | Singapore's Leading Criminal Law Firm"
-date: "2022-02-11"
-description: "Website design and development for Trident Law Corporation, one of Singapore's leading criminal law firms, delivering a professional online presence that builds client trust and communicates legal expertise."
-author: "noel"
-tags: ["website", "Work", "case study", "legal"]
-image: "/images/uploads/2022/05/TridentLawCorp_website.jpg"
-imageAlt: "Trident Law Corporation website screenshot"
-ai: "none"
+title: Trident Law Corporation | Singapore's Leading Criminal Law Firm
+date: 2022-02-11
+description: >-
+  Website design and development for Trident Law Corporation, one of Singapore's
+  leading criminal law firms, delivering a professional online presence that
+  builds client trust and communicates legal expertise.
+author: noel
+image: /images/uploads/2022/05/TridentLawCorp_website.jpg
+imageAlt: Trident Law Corporation website screenshot
+tags:
+  - website
+  - Work
+  - case-study
+  - legal
 ---
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
