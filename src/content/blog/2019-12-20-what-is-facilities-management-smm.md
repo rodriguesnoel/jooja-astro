@@ -1,14 +1,20 @@
 ---
-title: "What is Facilities Management? | SMM"
-date: "2019-12-20"
-description: "An educational explainer video produced for SMM Pte Ltd, demystifying the scope and value of professional facilities management for potential clients and stakeholders."
-author: "noel"
-tags: ["copywriting", "video marketing", "Work", "case study", "facilities management"]
-image: "https://img.youtube.com/vi/8fkk91N5RRM/hqdefault.jpg"
-imageAlt: "YouTube video thumbnail for What is Facilities Management SMM"
-ai: "none"
+title: What is Facilities Management? | SMM
+date: 2019-12-20
+description: >-
+  An educational explainer video produced for SMM Pte Ltd, demystifying the
+  scope and value of professional facilities management for potential clients
+  and stakeholders.
+author: noel
+image: https://img.youtube.com/vi/8fkk91N5RRM/hqdefault.jpg
+imageAlt: YouTube video thumbnail for What is Facilities Management SMM
+tags:
+  - copywriting
+  - video marketing
+  - Work
+  - case-study
+  - facilities management
 ---
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
