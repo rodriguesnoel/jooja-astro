@@ -1,14 +1,19 @@
 ---
-title: "Ethics in Business | Borouge"
-date: "2019-12-01"
-description: "A motion graphics corporate video produced for Kloo Pte Ltd, communicating Borouge's ethics and compliance standards in an engaging, accessible format."
-author: "noel"
-tags: ["copywriting", "video marketing", "Work", "case study", "corporate training"]
-image: "https://img.youtube.com/vi/RU9mqC7RmSo/hqdefault.jpg"
-imageAlt: "YouTube video thumbnail for Borouge Ethics in Business"
-ai: "none"
+title: Ethics in Business | Borouge
+date: 2019-12-01
+description: >-
+  A motion graphics corporate video produced for Kloo Pte Ltd, communicating
+  Borouge's ethics and compliance standards in an engaging, accessible format.
+author: noel
+image: https://img.youtube.com/vi/RU9mqC7RmSo/hqdefault.jpg
+imageAlt: YouTube video thumbnail for Borouge Ethics in Business
+tags:
+  - copywriting
+  - video marketing
+  - Work
+  - case-study
+  - corporate training
 ---
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
