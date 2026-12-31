@@ -8,8 +8,9 @@ export async function GET() {
   posts.sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
 
   // Safely find the two latest insight posts
-  const claudePost = posts.find(p => p.slug.includes("claude-isn-t-your-ai-assistant"));
-  const christmasPost = posts.find(p => p.slug.includes("merry-christmas-a-little-bit-of-hope"));
+  // If not found by slug, fall back to the first two posts in the sorted list
+  const claudePost = posts.find(p => p.slug.includes("claude-isn-t-your-ai-assistant")) || posts[0];
+  const christmasPost = posts.find(p => p.slug.includes("merry-christmas-a-little-bit-of-hope")) || posts[1];
 
   // Helper to safely format a post link
   const formatPostLink = (post: any) => {
