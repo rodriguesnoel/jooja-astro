@@ -1,14 +1,19 @@
 ---
-title: "Transforming Lives Through The Arts | BT BAF"
-date: "2019-09-26"
-description: "A documentary-style video produced for The RICE Company Limited, showcasing the Business Times Budding Artists Fund's mission to transform lives through the arts."
-author: "noel"
-tags: ["video marketing", "Work", "case study", "social enterprise"]
-image: "https://img.youtube.com/vi/ZSRy-u8zDYE/hqdefault.jpg"
-imageAlt: "YouTube video thumbnail for Transforming Lives Through The Arts"
-ai: "none"
+title: Transforming Lives Through The Arts | BT BAF
+date: 2019-09-26
+description: >-
+  A documentary-style video produced for The RICE Company Limited, showcasing
+  the Business Times Budding Artists Fund's mission to transform lives through
+  the arts.
+author: noel
+image: https://img.youtube.com/vi/ZSRy-u8zDYE/hqdefault.jpg
+imageAlt: YouTube video thumbnail for Transforming Lives Through The Arts
+tags:
+  - video marketing
+  - Work
+  - case-study
+  - social enterprise
 ---
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
