@@ -1,14 +1,19 @@
 ---
-title: "Singapore Cheshire Home | This is What We Call Home"
-date: "2024-02-15"
-description: "Corporate video for The Singapore Cheshire Home, a residential care facility for severely disabled adults, showcasing the home, its residents, and its mission of dignified long-term care."
-author: "noel"
-tags: ["video marketing", "Work", "case study", "non-profit"]
-image: "https://img.youtube.com/vi/1AdB2o1hCxA/hqdefault.jpg"
-imageAlt: "YouTube video thumbnail for Singapore Cheshire Home"
-ai: "none"
+title: Singapore Cheshire Home | This is What We Call Home
+date: 2024-02-15
+description: >-
+  Corporate video for The Singapore Cheshire Home, a residential care facility
+  for severely disabled adults, showcasing the home, its residents, and its
+  mission of dignified long-term care.
+author: noel
+image: https://img.youtube.com/vi/1AdB2o1hCxA/hqdefault.jpg
+imageAlt: YouTube video thumbnail for Singapore Cheshire Home
+tags:
+  - video marketing
+  - Work
+  - case-study
+  - non-profit
 ---
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
