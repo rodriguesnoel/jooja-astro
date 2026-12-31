@@ -1,14 +1,20 @@
 ---
-title: "Yellow Ribbon Community Project Archive (2017–2018)"
-date: "2018-12-31"
-description: "Documentary-style awareness films produced for the Yellow Ribbon Community Project, supporting the reintegration of ex-offenders and at-risk youth in Singapore."
-author: "noel"
-tags: ["Work", "video marketing", "Non-profit", "Social Impact", "Case Study"]
-image: "https://img.youtube.com/vi/8GHQzIZLdNI/hqdefault.jpg"
-imageAlt: "Yellow Ribbon Community Project 2018"
-ai: "none"
+title: Yellow Ribbon Community Project Archive (2017–2018)
+date: 2018-12-31
+description: >-
+  Documentary-style awareness films produced for the Yellow Ribbon Community
+  Project, supporting the reintegration of ex-offenders and at-risk youth in
+  Singapore.
+author: noel
+image: https://img.youtube.com/vi/8GHQzIZLdNI/hqdefault.jpg
+imageAlt: Yellow Ribbon Community Project 2018
+tags:
+  - Work
+  - video marketing
+  - Non-profit
+  - Social Impact
+  - case-study
 ---
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
