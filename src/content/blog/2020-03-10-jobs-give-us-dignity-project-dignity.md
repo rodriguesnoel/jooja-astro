@@ -1,14 +1,18 @@
 ---
-title: "Jobs Give Us Dignity | Project Dignity"
-date: "2020-03-10"
-description: "A video journey following four beneficiaries of Project Dignity as they share their stories of aspiration and challenge, produced for Kloo Pte Ltd."
-author: "noel"
-tags: ["video marketing", "Work", "case study", "social impact"]
-image: "https://img.youtube.com/vi/j_8pEH3uVHw/hqdefault.jpg"
-imageAlt: "YouTube video thumbnail for Jobs Give Us Dignity Project Dignity"
-ai: "none"
+title: Jobs Give Us Dignity | Project Dignity
+date: 2020-03-10
+description: >-
+  A video journey following four beneficiaries of Project Dignity as they share
+  their stories of aspiration and challenge, produced for Kloo Pte Ltd.
+author: noel
+image: https://img.youtube.com/vi/j_8pEH3uVHw/hqdefault.jpg
+imageAlt: YouTube video thumbnail for Jobs Give Us Dignity Project Dignity
+tags:
+  - video marketing
+  - Work
+  - case-study
+  - social impact
 ---
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
