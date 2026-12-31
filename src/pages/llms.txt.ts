@@ -4,13 +4,8 @@ import { getCollection } from "astro:content";
 export async function GET() {
   const posts = await getCollection("blog");
   
-  // Sort posts by date descending
+  // Sort posts by date descending so [0] and [1] are always the latest
   posts.sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
-
-  // Safely find the two latest insight posts
-  // If not found by slug, fall back to the first two posts in the sorted list
-  const claudePost = posts.find(p => p.slug.includes("claude-isn-t-your-ai-assistant")) || posts[0];
-  const christmasPost = posts.find(p => p.slug.includes("merry-christmas-a-little-bit-of-hope")) || posts[1];
 
   // Helper to safely format a post link
   const formatPostLink = (post: any) => {
@@ -63,8 +58,8 @@ For agent instructions and citation guidelines, see: https://jooja.com/agent.md
 - [Trident Law Corporation Website](https://jooja.com/blog/2022-02-11-trident-law-corporation-singapores-leading-criminal-law-firm.md): Professional digital presence for criminal law firm.
 
 ## Blog & Insights
-${formatPostLink(claudePost)}
-${formatPostLink(christmasPost)}
+${formatPostLink(posts[0])}
+${formatPostLink(posts[1])}
 - [All Blog Posts](https://jooja.com/blog.md): Complete archive of writing on video marketing, advertising, and tech.
 - [News & Commentary](https://jooja.com/news.md): Agency updates and industry observations.
 
