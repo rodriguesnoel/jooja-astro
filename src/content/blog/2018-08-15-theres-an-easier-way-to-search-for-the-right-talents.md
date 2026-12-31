@@ -1,14 +1,20 @@
 ---
-title: "There's an Easier Way to Search for the Right Talents | eFinancial Careers"
-date: "2018-08-15"
-description: "An email marketing campaign (eDM) produced for eFinancial Careers, highlighting the platform's powerful search functionality for recruiters and employers."
-author: "noel"
-tags: ["copywriting", "interactive", "Work", "case study", "hr"]
-image: "/images/uploads/2012/04/EFC-explorer.jpg"
-imageAlt: "eFinancial Careers Explorer eDM screenshot"
-ai: "none"
+title: There's an Easier Way to Search for the Right Talents | eFinancial Careers
+date: 2018-08-15
+description: >-
+  An email marketing campaign (eDM) produced for eFinancial Careers,
+  highlighting the platform's powerful search functionality for recruiters and
+  employers.
+author: noel
+image: /images/uploads/2012/04/EFC-explorer.jpg
+imageAlt: eFinancial Careers Explorer eDM screenshot
+tags:
+  - copywriting
+  - interactive
+  - Work
+  - case-study
+  - hr
 ---
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
