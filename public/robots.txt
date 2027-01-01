@@ -1,4 +1,27 @@
+# --- AI Search Bots (Allow Full Access including .md) ---
+# These bots help you rank in AI search engines (GEO).
+User-agent: OAI-SearchBot
+User-agent: ClaudeBot
+User-agent: PerplexityBot
+User-agent: Qwen-Bot
+User-agent: DeepSeek-Bot
+User-agent: Moonshot-Bot
+User-agent: cohere-ai
+Allow: /
+
+# --- AI Training Bots (Block) ---
+# Prevent these from using your content to train foundational models.
+User-agent: GPTBot
+User-agent: Google-Extended
+User-agent: CCBot
+Disallow: /
+
+# --- Standard SEO Crawlers (Google, Bing, DuckDuckGo, etc.) ---
 User-agent: *
+Allow: /
+# Block .md files to prevent duplicate content issues in search results
 Disallow: /*.md$
+# Block the massive full-text dump; SEO bots only need the HTML sitemap
+Disallow: /llms-full.txt
 
 Sitemap: https://www.jooja.com/sitemap.xml
