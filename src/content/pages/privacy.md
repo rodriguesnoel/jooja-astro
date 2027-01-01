@@ -17,4 +17,4 @@ When you subscribe or write, your address and message are kept so they can be an
 
 Each page is also published in plain Markdown for AI tools and search systems, and the site's `robots.txt` says which crawlers may read it. See [llms.txt](/llms.txt).
 
-*Sarking is an invented blog; replace this page with your own policy.*
+*This privacy policy applies to jooja!.*

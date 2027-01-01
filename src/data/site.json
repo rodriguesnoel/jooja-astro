@@ -1,14 +1,14 @@
 {
   "name": "jooja!",
   "tagline": "Data-driven stories that move people.",
-  "description": "Sarking is one person's notebook on making an old brick house warm, cheap to run and quiet on the planet: meter readings, costs, what worked and what didn't.",
+  "description": "jooja! is a Singapore-based video marketing agency specialising in content creation and web development.",
   "url": "https://jooja.com",
   "lang": "en",
   "locale": "en-GB",
   "email": "web@jooja.com",
   "titleTemplate": "{title} \u00b7 {site}",
   "shareImage": "/images/share.jpg",
-  "shareImageAlt": "Sarking \u2014 notes from making a draughty 1930s house use a third of the energy",
+  "shareImageAlt": "jooja! \u2014 notes from making a draughty 1930s house use a third of the energy",
   "social": [
     {
       "label": "YouTube",
@@ -80,7 +80,7 @@
     },
     "blog": {
       "title": "Writing",
-      "description": "Every post on Sarking, newest first.",
+      "description": "Every post on jooja!, newest first.",
       "allPosts": "All posts",
       "pageOf": "Page {current} of {total}",
       "pagination": "More posts",
@@ -93,9 +93,9 @@
     },
     "tags": {
       "title": "Topics",
-      "description": "Every topic Sarking writes about, and how often.",
+      "description": "Every topic jooja! writes about, and how often.",
       "tagTitle": "{tag}",
-      "tagDescription": "Every post on Sarking filed under \u201c{tag}\u201d.",
+      "tagDescription": "Every post on jooja! filed under \u201c{tag}\u201d.",
       "allTopics": "All topics"
     },
     "series": {
@@ -113,12 +113,12 @@
     },
     "archive": {
       "title": "Archive",
-      "description": "Everything on Sarking, by year.",
+      "description": "Everything on jooja!, by year.",
       "count": "{count} posts since {year}"
     },
     "search": {
       "title": "Search",
-      "description": "Search every post on Sarking.",
+      "description": "Search every post on jooja!.",
       "label": "Search posts",
       "placeholder": "Heat pump, loft, solar\u2026",
       "button": "Search",

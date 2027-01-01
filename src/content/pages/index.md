@@ -1,5 +1,5 @@
 ---
-title: Sarking
+title: jooja!
 description: One person's notebook on making a draughty 1930s house use a third of the energy — readings, costs, what worked and what didn't.
 sections:
   - type: intro
@@ -48,6 +48,6 @@ sections:
     heading: Series
   - type: topics
     eyebrow: Topics
-    heading: What Sarking writes about
+    heading: What jooja! writes about
     text: Most posts sit under two or three of these.
 ---
