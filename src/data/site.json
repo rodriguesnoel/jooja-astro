@@ -95,7 +95,7 @@
       "title": "Topics",
       "description": "Every topic jooja! writes about, and how often.",
       "tagTitle": "{tag}",
-      "tagDescription": "Every post on jooja! filed under "{tag}".",
+      "tagDescription": "Every post on jooja! filed under {tag}.",
       "allTopics": "All topics"
     },
     "series": {
