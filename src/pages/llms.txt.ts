@@ -11,6 +11,16 @@ export async function GET() {
   const currentYear = new Date().getFullYear();
   const recentYearsHeader = `${currentYear - 2}-${currentYear}`;
 
+  // --- NEW: Tag Normalization Helper ---
+  // Converts "Case Study", "WORK", or "case-study" all to "case-study"
+  const normalizeTag = (tag: string) => tag.toLowerCase().replace(/\s+/g, '-');
+  
+  const hasTag = (post: any, targetTag: string) => {
+    if (!post.data.tags) return false;
+    return post.data.tags.some((tag: string) => normalizeTag(tag) === targetTag);
+  };
+  // -------------------------------------
+
   // Helper to safely format a post link
   const formatPostLink = (post: any) => {
     if (!post || !post.slug || !post.data) return '';
@@ -19,17 +29,19 @@ export async function GET() {
   };
 
   // Dynamically select featured case studies (posts tagged 'case-study' from last 3 years)
+  // Now uses hasTag() which handles "Case Study", "case study", etc.
   const featuredCaseStudies = posts
     .filter(p => 
-      p.data.tags?.includes("case-study") && 
+      hasTag(p, 'case-study') && 
       p.data.date.getFullYear() >= (currentYear - 2)
     )
     .slice(0, 7);
 
   // Dynamically select notable past projects (posts tagged 'Work' older than 3 years)
+  // Now uses hasTag() which handles "Work", "work", etc.
   const notablePastProjects = posts
     .filter(p => 
-      p.data.tags?.includes("Work") && 
+      hasTag(p, 'work') && 
       p.data.date.getFullYear() < (currentYear - 2)
     )
     .slice(0, 6);
