@@ -122,9 +122,9 @@
       "label": "Search posts",
       "placeholder": "Heat pump, loft, solar\u2026",
       "button": "Search",
-      "results": "{count} posts match "{query}"",
-      "oneResult": "1 post matches "{query}"",
-      "none": "Nothing matches "{query}". Try a shorter word, or browse the topics.",
+      "results": "{count} posts match {query}",
+      "oneResult": "1 post matches {query}",
+      "none": "Nothing matches {query}. Try a shorter word, or browse the topics.",
       "hint": "Searches titles, summaries, topics and headings.",
       "noScript": "Search needs JavaScript. Every post is also listed in the archive."
     },
@@ -156,7 +156,7 @@
     "dev": {
       "unknownSection": "This section type has no component yet",
       "chooseForm": "Choose a form for this section.",
-      "unknownForm": "There is no form called "{id}". Choose one from the forms."
+      "unknownForm": "There is no form called {id}. Choose one from the forms."
     }
   }
 }
