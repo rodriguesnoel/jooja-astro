@@ -1,5 +1,5 @@
 ---
-title: "Opera Company of Philadelphia \u201cFlash Brindisi\u201d at Reading Terminal Market"
+title: "Opera Company of Philadelphia "Flash Brindisi" at Reading Terminal Market"
 date: "2010-06-27"
 description: ""
 author: "noel"

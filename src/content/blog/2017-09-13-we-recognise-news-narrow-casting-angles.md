@@ -1,5 +1,5 @@
 ---
-title: "We Recognise News \u201cNarrow Casting\u201d Angles"
+title: "We Recognise News "Narrow Casting" Angles"
 date: "2017-09-13"
 description: ""
 author: "noel"
