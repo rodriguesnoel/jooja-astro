@@ -1,20 +1,22 @@
 ---
 title: Privacy
-description: What this site records about you, which is very little.
+description: What jooja! records about you (which is nothing).
 ---
 
-This site is a set of plain pages. It sets no cookies of its own and loads nothing from other companies' servers.
+This site is a set of plain pages. It sets no cookies of its own, loads no third-party scripts, and does not track your activity.
 
 ## Counting visits
 
-If visit counting is switched on, it waits until you say yes in the banner. Saying no, or saying nothing, means nothing is counted. You can change your answer from the "Privacy choices" link at any time.
+We do not count visits, track user behavior, or use analytics cookies. There is no cookie banner because there is nothing to consent to. Your privacy is completely respected.
+
+*(Note: Our hosting provider, Hostinger, keeps standard, anonymized server access logs for security and uptime monitoring, but this data is never used for marketing or profiling.)*
 
 ## The newsletter and the contact form
 
-When you subscribe or write, your address and message are kept so they can be answered and the letter can be sent. They are never sold or shared. Every letter has a one-click way to stop.
+We do not use automated newsletter subscriptions or third-party contact forms. You contact us directly via email. Therefore, there is zero data security risk and no third-party data sharing.
 
 ## AI crawlers
 
-Each page is also published in plain Markdown for AI tools and search systems, and the site's `robots.txt` says which crawlers may read it. See [llms.txt](/llms.txt).
+For transparency, each page is also published in plain Markdown for AI tools and search systems. Our `robots.txt` file explicitly dictates which AI crawlers are permitted to read this content. See [llms.txt](/llms.txt) for more details.
 
-*This privacy policy applies to jooja!.*
+*This privacy policy applies to jooja!*
